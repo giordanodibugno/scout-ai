@@ -34,13 +34,13 @@ After a patrol picks a site, A* finds a shortest walking route \citep{hart}. It 
 
 \section{Experimental setup}
 \paragraph{Patrol policies.}
-\emph{Nearest} chooses the eligible station with the least walking time, breaking ties by station ID. \emph{Random} draws uniformly from eligible stations. Under \emph{Monte Carlo tree search} (MCTS), each patrol runs its own 100-iteration search at each destination decision. UCT balances mean reward against exploration with coefficient $\sqrt{2}$ \citep{kocsis}. Once the tree expands, the focal patrol samples eligible destinations in the rollout. Other patrols keep their current commitments and use walking time plus service duration to choose their next station. From decision time $t$ with deadline $D$, finishing at $T\leq D$ earns $1-(T-t)/(D-t+1)$. A timeout earns zero. The most visited root action is played. Thus planning rewards the focal patrol's timely finish, while the designer evaluates the whole group.
+\emph{Nearest} adapts the nearest-neighbour tour heuristic \citep{rosenkrantz} to eligible stations, using walking time and breaking ties by station ID. \emph{Random} draws uniformly from eligible stations. Each patrol uses \emph{Monte Carlo tree search} (MCTS) \citep{coulom} with 100 iterations per destination decision. The UCT tree policy \citep{kocsis} balances mean reward against exploration with coefficient $\sqrt{2}$. Once the tree expands, the focal patrol samples eligible destinations in the rollout. Other patrols keep their current commitments and use walking time plus service duration to choose their next station. From decision time $t$ with deadline $D$, finishing at $T\leq D$ earns $1-(T-t)/(D-t+1)$. A timeout earns zero. The most visited root action is played. Thus planning rewards the focal patrol's timely finish, while the designer evaluates the whole group.
 
 \paragraph{Selecting a move before evaluating policies.}
 The initial sites for A, B, C, D, E, G, H and F were C3, C1, C5, C4, C6, C9, C2 and C7. Each of the eight stations could move to the sole empty site C8. For each of these eight alternatives and the starting layout, I summed shortest-path times from P through every stamp order to F. I ranked the alternatives by shortest attainable walk, then by median walk across the 5,040 orders, then by station ID. No patrol-policy outcomes entered this selection. The minimum measures what a single patrol could achieve without a queue. The median distinguishes layouts that offer equally good best cases.
 
 \paragraph{Comparisons.}
-The primary outcome was the number of patrols finishing by minute 55 (out of four). I reran the games with a 100-minute deadline to observe complete journeys, since MCTS's reward depends on the deadline. For each layout and deadline, I ran Nearest once, Random on seeds 100--227 and MCTS on seeds 100--107. All four patrols used the same policy within a game. The two layouts used matching seeds, giving $2\times2\times(1+128+8)=548$ games. The replicate is a game, since its four patrols share queues. Descriptive 95\% percentile bootstrap intervals resample paired game differences 10,000 times (seed 2026).
+The primary outcome was the number of patrols finishing by minute 55 (out of four). I reran the games with a 100-minute deadline to observe complete journeys, since MCTS's reward depends on the deadline. For each layout and deadline, I ran Nearest once, Random on seeds 100--227 and MCTS on seeds 100--107. All four patrols used the same policy within a game. The two layouts used matching seeds, giving $2\times2\times(1+128+8)=548$ games. The replicate is a game, since its four patrols share queues. For descriptive 95\% percentile bootstrap intervals \citep[chap.~13]{bootstrap}, I resampled the paired game differences 10,000 times (seed 2026).
 
 \section{Results}
 \paragraph{How do patrols spend their time?}
@@ -95,16 +95,41 @@ These results concern one mapped neighbourhood, simultaneous starts, determinist
 
 \paragraph{Code and data.} \coderepository\ The reproduction script is \texttt{experiments/passi\_free\_order.py}. It writes the layouts, individual patrol orders and paired summaries to \texttt{results/passi\_free\_order/}.
 
-\begin{thebibliography}{2}
-\bibitem[Hart et~al.(1968)]{hart} P.~E. Hart, N.~J. Nilsson and B.~Raphael. A formal basis for the heuristic determination of minimum cost paths. \emph{IEEE Transactions on Systems Science and Cybernetics}, 4(2), 100--107, 1968. \href{https://doi.org/10.1109/TSSC.1968.300136}{doi:10.1109/TSSC.1968.300136}.
-\bibitem[Kocsis and Szepesv\'ari(2006)]{kocsis} L.~Kocsis and Cs.~Szepesv\'ari. Bandit based Monte-Carlo planning. \emph{European Conference on Machine Learning}, 282--293, 2006. \href{https://doi.org/10.1007/11871842_29}{doi:10.1007/11871842\_29}.
+\clearpage
+\begin{thebibliography}{9}
+\bibitem[Coulom(2007)]{coulom}
+R.~Coulom. \href{https://doi.org/10.1007/978-3-540-75538-8_7}{Efficient selectivity and backup operators in Monte-Carlo tree search}. In \emph{Computers and Games}, LNCS 4630, 72--83, 2007.
+
+\bibitem[Efron and Tibshirani(1993)]{bootstrap}
+B.~Efron and R.~J. Tibshirani. \href{https://doi.org/10.1201/9780429246593}{\emph{An Introduction to the Bootstrap}}. Chapman \& Hall, 1993. Chapter~13, Confidence intervals based on bootstrap percentiles.
+
+\bibitem[Floyd(1962)]{floyd}
+R.~W. Floyd. \href{https://doi.org/10.1145/367766.368168}{Algorithm 97: Shortest path}. \emph{Communications of the ACM}, 5(6), 345, 1962.
+
+\bibitem[Hart et~al.(1968)]{hart}
+P.~E. Hart, N.~J. Nilsson and B.~Raphael. \href{https://doi.org/10.1109/TSSC.1968.300136}{A formal basis for the heuristic determination of minimum cost paths}. \emph{IEEE Transactions on Systems Science and Cybernetics}, 4(2), 100--107, 1968.
+
+\bibitem[Kirkpatrick et~al.(1983)]{kirkpatrick}
+S.~Kirkpatrick, C.~D. Gelatt, Jr., and M.~P. Vecchi. \href{https://doi.org/10.1126/science.220.4598.671}{Optimization by simulated annealing}. \emph{Science}, 220(4598), 671--680, 1983.
+
+\bibitem[Kocsis and Szepesv\'ari(2006)]{kocsis}
+L.~Kocsis and Cs.~Szepesv\'ari. \href{https://doi.org/10.1007/11871842_29}{Bandit based Monte-Carlo planning}. In \emph{Machine Learning: ECML 2006}, LNCS 4212, 282--293, 2006.
+
+\bibitem[Luke(2013)]{luke}
+S.~Luke. \href{https://people.cs.gmu.edu/~sean/book/metaheuristics/}{\emph{Essentials of Metaheuristics}}. Second edition, Lulu, 2013.
+
+\bibitem[Rosenkrantz et~al.(1977)]{rosenkrantz}
+D.~J. Rosenkrantz, R.~E. Stearns and P.~M. Lewis II. \href{https://doi.org/10.1137/0206041}{An analysis of several heuristics for the traveling salesman problem}. \emph{SIAM Journal on Computing}, 6(3), 563--581, 1977.
+
+\bibitem[Warshall(1962)]{warshall}
+S.~Warshall. \href{https://doi.org/10.1145/321105.321107}{A theorem on Boolean matrices}. \emph{Journal of the ACM}, 9(1), 11--12, 1962.
 \end{thebibliography}
 
 \clearpage
 \appendix
 \section{Verification and supplementary experiments}
 \paragraph{Checking the geometry.}
-Table~\ref{tab:moves} reports the complete single-move comparison. As an independent route-cost check, Floyd--Warshall distances from all 33 nodes to the nine sites agreed with A*. For each of the nine layouts, one simulator patrol replayed a minimum walking order and finished at the geometric minimum plus 17 minutes, with no queue. Across all 72 choices of empty site and finish site, enumerating 5,040 orders per choice gave a global minimum individual walk of 26 minutes. Thus the chosen single move is one minute above the best achievable walking cost if the layout can be redesigned freely.
+Table~\ref{tab:moves} reports the complete single-move comparison. As an independent route-cost check, I computed all-pairs shortest paths with the Floyd--Warshall recurrence \citep{floyd,warshall}. Distances from all 33 nodes to the nine sites agreed with A*. For each of the nine layouts, one simulator patrol replayed a minimum walking order and finished at the geometric minimum plus 17 minutes, with no queue. Across all 72 choices of empty site and finish site, enumerating 5,040 orders per choice gave a global minimum individual walk of 26 minutes. Thus the chosen single move is one minute above the best achievable walking cost if the layout can be redesigned freely.
 
 \begin{table}[h]
 \centering
@@ -127,5 +152,5 @@ For every finishing patrol, service records were checked for seven distinct stam
 In a separate single-patrol corridor, the start is one minute from A and four from B, A and B are five minutes apart, and services take seven minutes in total. With the finish next to A, visiting A first would take $1+5+6+7=19$ minutes. Visiting B first takes $4+5+1+7=17$, exactly the deadline. Nearest timed out, whereas MCTS finished at 17 in all 48 seeds. Moving the finish next to B made the nearest-first order optimal at 14 minutes. This small control illustrates how the last leg can change the best first decision.
 
 \paragraph{Budgeted searches for station locations.}
-An earlier, separate three-station experiment benchmarked search methods against all $9\times8\times7=504$ assignments on the same road graph. A greedy patrol policy chose by travel plus service duration. Layouts were ranked by completions, then capped finish-time sum and total queueing. At the 20-minute deadline and a matched budget of 19 distinct layouts, hill climbing found a global optimum from one of four starts. Random sampling found one in 4 of 48 searches and simulated annealing in 12 of 48. With a ceiling of 50 evaluations, the latter two counts became 20 and 18. The four starts shared twelve seeds, and the methods could stop at different costs under the ceiling. These are descriptive success counts. The selected eight-station relocation in the main study was evaluated exhaustively.
+An earlier, separate three-station experiment benchmarked search methods against all $9\times8\times7=504$ assignments on the same road graph. A greedy patrol policy chose by travel plus service duration. Layouts were ranked by completions, then capped finish-time sum and total queueing. I compared hill climbing and random search \citep{luke} with simulated annealing \citep{kirkpatrick}. At the 20-minute deadline and a matched budget of 19 distinct layouts, hill climbing found a global optimum from one of four starts. Random sampling found one in 4 of 48 searches and simulated annealing in 12 of 48. With a ceiling of 50 evaluations, the latter two counts became 20 and 18. The four starts shared twelve seeds, and the methods could stop at different costs under the ceiling. These are descriptive success counts. The selected eight-station relocation in the main study was evaluated exhaustively.
 \end{document}

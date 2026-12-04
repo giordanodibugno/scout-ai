@@ -2351,6 +2351,14 @@ risultati e conclusioni. L'appendice raccoglie la verifica delle distanze,
 l'esempio calcolabile a mano e il confronto tra metodi di ricerca delle
 posizioni. Abbiamo ricontrollato le medie a 55 minuti sui registri delle
 548 partite e verificato l'impaginazione del PDF compilato. La matricola
-compare nel frontespizio del PDF di quattro pagine. La sezione
+compare nel frontespizio del PDF. La sezione
 «Code and data» del [report](docs/report/project.tex) rimanda al
 [repository pubblico](https://github.com/giordanodibugno/scout-ai).
+
+La bibliografia distingue il lavoro di Coulom sulla MCTS da quello di
+Kocsis e Szepesvári sulla regola UCT usata per scegliere il ramo da
+esplorare. I riferimenti coprono anche A*, l'euristica della base più
+vicina, il bootstrap percentile, Floyd–Warshall, hill climbing, ricerca
+casuale e simulated annealing. Nel PDF compilato abbiamo verificato la
+corrispondenza fra i richiami e le nove voci bibliografiche con link.
+Il testo occupa tre pagine, i riferimenti la quarta e l'appendice la quinta.
