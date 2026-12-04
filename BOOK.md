@@ -2358,7 +2358,8 @@ compare nel frontespizio del PDF. La sezione
 La bibliografia distingue il lavoro di Coulom sulla MCTS da quello di
 Kocsis e Szepesvári sulla regola UCT usata per scegliere il ramo da
 esplorare. I riferimenti coprono anche A*, l'euristica della base più
-vicina, il bootstrap percentile, Floyd–Warshall, hill climbing, ricerca
-casuale e simulated annealing. Nel PDF compilato abbiamo verificato la
-corrispondenza fra i richiami e le nove voci bibliografiche con link.
-Il testo occupa tre pagine, i riferimenti la quarta e l'appendice la quinta.
+vicina, hill climbing, ricerca casuale e simulated annealing. Per la
+presentazione riportiamo il confronto diretto fra partite con lo stesso
+seme. A 55 minuti MCTS migliora in sei casi su otto, pareggia in uno e
+peggiora in uno. In appendice il replay con una sola pattuglia permette
+di verificare il tempo di arrivo sommando al cammino i 17 minuti di prove.

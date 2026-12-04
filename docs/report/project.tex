@@ -40,7 +40,7 @@ After a patrol picks a site, A* finds a shortest walking route \citep{hart}. It 
 The initial sites for A, B, C, D, E, G, H and F were C3, C1, C5, C4, C6, C9, C2 and C7. Each of the eight stations could move to the sole empty site C8. For each of these eight alternatives and the starting layout, I summed shortest-path times from P through every stamp order to F. I ranked the alternatives by shortest attainable walk, then by median walk across the 5,040 orders, then by station ID. No patrol-policy outcomes entered this selection. The minimum measures what a single patrol could achieve without a queue. The median distinguishes layouts that offer equally good best cases.
 
 \paragraph{Comparisons.}
-The primary outcome was the number of patrols finishing by minute 55 (out of four). I reran the games with a 100-minute deadline to observe complete journeys, since MCTS's reward depends on the deadline. For each layout and deadline, I ran Nearest once, Random on seeds 100--227 and MCTS on seeds 100--107. All four patrols used the same policy within a game. The two layouts used matching seeds, giving $2\times2\times(1+128+8)=548$ games. The replicate is a game, since its four patrols share queues. For descriptive 95\% percentile bootstrap intervals \citep[chap.~13]{bootstrap}, I resampled the paired game differences 10,000 times (seed 2026).
+The primary outcome was the number of patrols finishing by minute 55 (out of four). I reran the games with a 100-minute deadline to observe complete journeys, since MCTS's reward depends on the deadline. For each layout and deadline, I ran Nearest once, Random on seeds 100--227 and MCTS on seeds 100--107. All four patrols used the same policy within a game. The two layouts used matching seeds, giving $2\times2\times(1+128+8)=548$ games. The replicate is a game, since its four patrols share queues. For each seed, I compared how many patrols finished before and after the move.
 
 \section{Results}
 \paragraph{How do patrols spend their time?}
@@ -86,7 +86,7 @@ MCTS & 1.625 & 2.875 & 6 & 1 & 1\\
 \paragraph{Does a shorter walk translate into timely arrivals?}
 With Nearest all four patrols chose the same sequence in both layouts: C, D, B, H, A, E, G, F. The leg from G at C9 to the finish dropped from nine to three minutes. Each patrol saved six minutes and kept exactly the same queueing time. With the longer deadline the original finish times were 50, 53, 56 and 59. The new finish times were 44, 47, 50 and 53. This accounts for the increase from two to four completions at minute 55 (Table~\ref{tab:arrivals}).
 
-MCTS gained 1.25 finishers per game on average (paired interval $+0.38$ to $+2.00$). In seed 102, however, three patrols finished before the move and only two afterwards. Replanning can change visiting orders as well as the queues that patrols create for one another. Random gained 0.125 finishers on average (interval $+0.07$ to $+0.19$), with zero finishers in 105 of 128 games even after relocation.
+Across the eight matched MCTS games, six improved after the move, one tied and one worsened. The mean gain was 1.25 finishers per game. In seed 102, however, three patrols finished before the move and only two afterwards. Replanning can change visiting orders as well as the queues that patrols create for one another. Random gained 0.125 finishers on average, with zero finishers in 105 of 128 games even after relocation.
 
 \section{Conclusion}
 For a leader watching a game, a short queue is an ambiguous signal. Dispersing the patrols reduced waiting, yet long walks delayed the group's return. Changing the location of the finish offered a different intervention: in this network it shortened six of every seven possible orders and made it feasible for all four nearest-station patrols to finish by minute 55. The simulator makes that difference inspectable, down to the last leg and the minute at which each patrol arrives.
@@ -96,15 +96,11 @@ These results concern one mapped neighbourhood, simultaneous starts, determinist
 \paragraph{Code and data.} \coderepository\ The reproduction script is \texttt{experiments/passi\_free\_order.py}. It writes the layouts, individual patrol orders and paired summaries to \texttt{results/passi\_free\_order/}.
 
 \clearpage
-\begin{thebibliography}{9}
+\begin{thebibliography}{6}
 \bibitem[Coulom(2007)]{coulom}
 R.~Coulom. \href{https://doi.org/10.1007/978-3-540-75538-8_7}{Efficient selectivity and backup operators in Monte-Carlo tree search}. In \emph{Computers and Games}, LNCS 4630, 72--83, 2007.
 
-\bibitem[Efron and Tibshirani(1993)]{bootstrap}
-B.~Efron and R.~J. Tibshirani. \href{https://doi.org/10.1201/9780429246593}{\emph{An Introduction to the Bootstrap}}. Chapman \& Hall, 1993. Chapter~13, Confidence intervals based on bootstrap percentiles.
 
-\bibitem[Floyd(1962)]{floyd}
-R.~W. Floyd. \href{https://doi.org/10.1145/367766.368168}{Algorithm 97: Shortest path}. \emph{Communications of the ACM}, 5(6), 345, 1962.
 
 \bibitem[Hart et~al.(1968)]{hart}
 P.~E. Hart, N.~J. Nilsson and B.~Raphael. \href{https://doi.org/10.1109/TSSC.1968.300136}{A formal basis for the heuristic determination of minimum cost paths}. \emph{IEEE Transactions on Systems Science and Cybernetics}, 4(2), 100--107, 1968.
@@ -121,15 +117,13 @@ S.~Luke. \href{https://people.cs.gmu.edu/~sean/book/metaheuristics/}{\emph{Essen
 \bibitem[Rosenkrantz et~al.(1977)]{rosenkrantz}
 D.~J. Rosenkrantz, R.~E. Stearns and P.~M. Lewis II. \href{https://doi.org/10.1137/0206041}{An analysis of several heuristics for the traveling salesman problem}. \emph{SIAM Journal on Computing}, 6(3), 563--581, 1977.
 
-\bibitem[Warshall(1962)]{warshall}
-S.~Warshall. \href{https://doi.org/10.1145/321105.321107}{A theorem on Boolean matrices}. \emph{Journal of the ACM}, 9(1), 11--12, 1962.
 \end{thebibliography}
 
 \clearpage
 \appendix
 \section{Verification and supplementary experiments}
 \paragraph{Checking the geometry.}
-Table~\ref{tab:moves} reports the complete single-move comparison. As an independent route-cost check, I computed all-pairs shortest paths with the Floyd--Warshall recurrence \citep{floyd,warshall}. Distances from all 33 nodes to the nine sites agreed with A*. For each of the nine layouts, one simulator patrol replayed a minimum walking order and finished at the geometric minimum plus 17 minutes, with no queue. Across all 72 choices of empty site and finish site, enumerating 5,040 orders per choice gave a global minimum individual walk of 26 minutes. Thus the chosen single move is one minute above the best achievable walking cost if the layout can be redesigned freely.
+Table~\ref{tab:moves} reports the complete single-move comparison. For each of the nine layouts, one simulator patrol replayed a minimum walking order and finished at the geometric minimum plus 17 minutes, with no queue. Across all 72 choices of empty site and finish site, enumerating 5,040 orders per choice gave a global minimum individual walk of 26 minutes. Thus the chosen single move is one minute above the best achievable walking cost if the layout can be redesigned freely.
 
 \begin{table}[h]
 \centering
