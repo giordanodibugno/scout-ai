@@ -2351,5 +2351,6 @@ risultati e conclusioni. L'appendice raccoglie la verifica delle distanze,
 l'esempio calcolabile a mano e il confronto tra metodi di ricerca delle
 posizioni. Abbiamo ricontrollato le medie a 55 minuti sui registri delle
 548 partite e verificato l'impaginazione del PDF compilato. La matricola
-compare nel frontespizio del PDF di quattro pagine. Per la consegna resta
-da inserire il collegamento pubblico al repository nel [sorgente](docs/report/project.tex).
+compare nel frontespizio del PDF di quattro pagine. La sezione
+«Code and data» del [report](docs/report/project.tex) rimanda al
+[repository pubblico](https://github.com/giordanodibugno/scout-ai).

@@ -1,5 +1,8 @@
 # Scout AI
 
+Il [report del progetto in inglese](output/pdf/scout-ai-report.pdf) descrive
+il simulatore, i risultati sperimentali e i controlli di riproducibilità.
+
 Il [poster A1](output/pdf/poster-i-passi.pdf) presenta il gioco dei sette
 timbri ai Passi. Lo [studio a ordine libero](STUDIO_PASSI_LIBERO.md)
 raccoglie il protocollo, le 548 partite e le due configurazioni della finale.
