@@ -1,0 +1,95 @@
+{
+  "bases": {
+    "A": "C5",
+    "B": "C1",
+    "C": "C8",
+    "D": "C2",
+    "E": "C6",
+    "F": "C9"
+  },
+  "seed": 100,
+  "deadline": 32,
+  "policies": [
+    "nearest",
+    "random",
+    "mcts"
+  ],
+  "editor": {
+    "items": [
+      "buono",
+      "mappa",
+      "codice",
+      "sigillo"
+    ],
+    "starting_items": [
+      "buono"
+    ],
+    "rules": {
+      "A": {
+        "required_items": [
+          "buono"
+        ],
+        "consumed_items": [
+          "buono"
+        ],
+        "reward_items": [
+          "mappa"
+        ]
+      },
+      "B": {
+        "required_items": [
+          "buono"
+        ],
+        "consumed_items": [
+          "buono"
+        ],
+        "reward_items": [
+          "mappa"
+        ]
+      },
+      "C": {
+        "required_items": [
+          "mappa"
+        ],
+        "consumed_items": [
+          "mappa"
+        ],
+        "reward_items": [
+          "codice"
+        ]
+      },
+      "D": {
+        "required_items": [
+          "mappa"
+        ],
+        "consumed_items": [
+          "mappa"
+        ],
+        "reward_items": [
+          "codice"
+        ]
+      },
+      "E": {
+        "required_items": [
+          "codice"
+        ],
+        "consumed_items": [
+          "codice"
+        ],
+        "reward_items": [
+          "sigillo"
+        ]
+      },
+      "F": {
+        "required_items": [
+          "sigillo"
+        ],
+        "consumed_items": [
+          "sigillo"
+        ],
+        "reward_items": []
+      }
+    },
+    "final_prerequisites": []
+  }
+}

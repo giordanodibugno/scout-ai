@@ -1,0 +1,123 @@
+{
+  "bases": {
+    "A": "C5",
+    "B": "C4",
+    "C": "C8",
+    "D": "C9",
+    "E": "C6",
+    "G": "C3",
+    "H": "C2",
+    "F": "C1"
+  },
+  "seed": 100,
+  "deadline": 49,
+  "policies": [
+    "nearest",
+    "random",
+    "mcts"
+  ],
+  "editor": {
+    "items": [
+      "pass_A",
+      "pass_B",
+      "pass_C",
+      "pass_D",
+      "pass_E",
+      "pass_G",
+      "pass_H",
+      "pass_F"
+    ],
+    "starting_items": [
+      "pass_A"
+    ],
+    "rules": {
+      "A": {
+        "required_items": [
+          "pass_A"
+        ],
+        "consumed_items": [
+          "pass_A"
+        ],
+        "reward_items": [
+          "pass_B"
+        ]
+      },
+      "B": {
+        "required_items": [
+          "pass_B"
+        ],
+        "consumed_items": [
+          "pass_B"
+        ],
+        "reward_items": [
+          "pass_C"
+        ]
+      },
+      "C": {
+        "required_items": [
+          "pass_C"
+        ],
+        "consumed_items": [
+          "pass_C"
+        ],
+        "reward_items": [
+          "pass_D"
+        ]
+      },
+      "D": {
+        "required_items": [
+          "pass_D"
+        ],
+        "consumed_items": [
+          "pass_D"
+        ],
+        "reward_items": [
+          "pass_E"
+        ]
+      },
+      "E": {
+        "required_items": [
+          "pass_E"
+        ],
+        "consumed_items": [
+          "pass_E"
+        ],
+        "reward_items": [
+          "pass_G"
+        ]
+      },
+      "G": {
+        "required_items": [
+          "pass_G"
+        ],
+        "consumed_items": [
+          "pass_G"
+        ],
+        "reward_items": [
+          "pass_H"
+        ]
+      },
+      "H": {
+        "required_items": [
+          "pass_H"
+        ],
+        "consumed_items": [
+          "pass_H"
+        ],
+        "reward_items": [
+          "pass_F"
+        ]
+      },
+      "F": {
+        "required_items": [
+          "pass_F"
+        ],
+        "consumed_items": [
+          "pass_F"
+        ],
+        "reward_items": []
+      }
+    },
+    "final_prerequisites": []
+  }
+}

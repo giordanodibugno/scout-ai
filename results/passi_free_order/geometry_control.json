@@ -1,0 +1,443 @@
+{
+  "classes": [
+    {
+      "empty": "C1",
+      "final": "C2",
+      "minimum": 28,
+      "median": 49.0
+    },
+    {
+      "empty": "C1",
+      "final": "C3",
+      "minimum": 28,
+      "median": 49.0
+    },
+    {
+      "empty": "C1",
+      "final": "C4",
+      "minimum": 28,
+      "median": 52.0
+    },
+    {
+      "empty": "C1",
+      "final": "C5",
+      "minimum": 32,
+      "median": 51.0
+    },
+    {
+      "empty": "C1",
+      "final": "C6",
+      "minimum": 28,
+      "median": 50.0
+    },
+    {
+      "empty": "C1",
+      "final": "C7",
+      "minimum": 29,
+      "median": 48.0
+    },
+    {
+      "empty": "C1",
+      "final": "C8",
+      "minimum": 29,
+      "median": 52.0
+    },
+    {
+      "empty": "C1",
+      "final": "C9",
+      "minimum": 28,
+      "median": 51.0
+    },
+    {
+      "empty": "C2",
+      "final": "C1",
+      "minimum": 30,
+      "median": 49.0
+    },
+    {
+      "empty": "C2",
+      "final": "C3",
+      "minimum": 30,
+      "median": 49.0
+    },
+    {
+      "empty": "C2",
+      "final": "C4",
+      "minimum": 30,
+      "median": 52.0
+    },
+    {
+      "empty": "C2",
+      "final": "C5",
+      "minimum": 34,
+      "median": 51.0
+    },
+    {
+      "empty": "C2",
+      "final": "C6",
+      "minimum": 30,
+      "median": 50.0
+    },
+    {
+      "empty": "C2",
+      "final": "C7",
+      "minimum": 31,
+      "median": 49.0
+    },
+    {
+      "empty": "C2",
+      "final": "C8",
+      "minimum": 31,
+      "median": 52.0
+    },
+    {
+      "empty": "C2",
+      "final": "C9",
+      "minimum": 30,
+      "median": 51.0
+    },
+    {
+      "empty": "C3",
+      "final": "C1",
+      "minimum": 27,
+      "median": 50.0
+    },
+    {
+      "empty": "C3",
+      "final": "C2",
+      "minimum": 27,
+      "median": 49.0
+    },
+    {
+      "empty": "C3",
+      "final": "C4",
+      "minimum": 30,
+      "median": 52.0
+    },
+    {
+      "empty": "C3",
+      "final": "C5",
+      "minimum": 31,
+      "median": 51.0
+    },
+    {
+      "empty": "C3",
+      "final": "C6",
+      "minimum": 29,
+      "median": 49.0
+    },
+    {
+      "empty": "C3",
+      "final": "C7",
+      "minimum": 28,
+      "median": 49.0
+    },
+    {
+      "empty": "C3",
+      "final": "C8",
+      "minimum": 31,
+      "median": 52.0
+    },
+    {
+      "empty": "C3",
+      "final": "C9",
+      "minimum": 30,
+      "median": 50.0
+    },
+    {
+      "empty": "C4",
+      "final": "C1",
+      "minimum": 26,
+      "median": 54.0
+    },
+    {
+      "empty": "C4",
+      "final": "C2",
+      "minimum": 28,
+      "median": 54.0
+    },
+    {
+      "empty": "C4",
+      "final": "C3",
+      "minimum": 30,
+      "median": 54.0
+    },
+    {
+      "empty": "C4",
+      "final": "C5",
+      "minimum": 30,
+      "median": 55.0
+    },
+    {
+      "empty": "C4",
+      "final": "C6",
+      "minimum": 30,
+      "median": 54.0
+    },
+    {
+      "empty": "C4",
+      "final": "C7",
+      "minimum": 27,
+      "median": 52.0
+    },
+    {
+      "empty": "C4",
+      "final": "C8",
+      "minimum": 30,
+      "median": 55.0
+    },
+    {
+      "empty": "C4",
+      "final": "C9",
+      "minimum": 30,
+      "median": 54.0
+    },
+    {
+      "empty": "C5",
+      "final": "C1",
+      "minimum": 30,
+      "median": 52.0
+    },
+    {
+      "empty": "C5",
+      "final": "C2",
+      "minimum": 32,
+      "median": 52.0
+    },
+    {
+      "empty": "C5",
+      "final": "C3",
+      "minimum": 30,
+      "median": 52.0
+    },
+    {
+      "empty": "C5",
+      "final": "C4",
+      "minimum": 30,
+      "median": 53.0
+    },
+    {
+      "empty": "C5",
+      "final": "C6",
+      "minimum": 30,
+      "median": 52.0
+    },
+    {
+      "empty": "C5",
+      "final": "C7",
+      "minimum": 31,
+      "median": 49.0
+    },
+    {
+      "empty": "C5",
+      "final": "C8",
+      "minimum": 31,
+      "median": 53.0
+    },
+    {
+      "empty": "C5",
+      "final": "C9",
+      "minimum": 30,
+      "median": 52.0
+    },
+    {
+      "empty": "C6",
+      "final": "C1",
+      "minimum": 28,
+      "median": 50.0
+    },
+    {
+      "empty": "C6",
+      "final": "C2",
+      "minimum": 30,
+      "median": 50.0
+    },
+    {
+      "empty": "C6",
+      "final": "C3",
+      "minimum": 29,
+      "median": 49.0
+    },
+    {
+      "empty": "C6",
+      "final": "C4",
+      "minimum": 28,
+      "median": 52.0
+    },
+    {
+      "empty": "C6",
+      "final": "C5",
+      "minimum": 32,
+      "median": 51.0
+    },
+    {
+      "empty": "C6",
+      "final": "C7",
+      "minimum": 29,
+      "median": 49.0
+    },
+    {
+      "empty": "C6",
+      "final": "C8",
+      "minimum": 29,
+      "median": 51.0
+    },
+    {
+      "empty": "C6",
+      "final": "C9",
+      "minimum": 28,
+      "median": 49.0
+    },
+    {
+      "empty": "C7",
+      "final": "C1",
+      "minimum": 26,
+      "median": 46.0
+    },
+    {
+      "empty": "C7",
+      "final": "C2",
+      "minimum": 28,
+      "median": 47.0
+    },
+    {
+      "empty": "C7",
+      "final": "C3",
+      "minimum": 26,
+      "median": 46.0
+    },
+    {
+      "empty": "C7",
+      "final": "C4",
+      "minimum": 26,
+      "median": 48.0
+    },
+    {
+      "empty": "C7",
+      "final": "C5",
+      "minimum": 28,
+      "median": 47.0
+    },
+    {
+      "empty": "C7",
+      "final": "C6",
+      "minimum": 26,
+      "median": 46.0
+    },
+    {
+      "empty": "C7",
+      "final": "C8",
+      "minimum": 27,
+      "median": 47.0
+    },
+    {
+      "empty": "C7",
+      "final": "C9",
+      "minimum": 26,
+      "median": 47.0
+    },
+    {
+      "empty": "C8",
+      "final": "C1",
+      "minimum": 29,
+      "median": 53.0
+    },
+    {
+      "empty": "C8",
+      "final": "C2",
+      "minimum": 31,
+      "median": 53.0
+    },
+    {
+      "empty": "C8",
+      "final": "C3",
+      "minimum": 30,
+      "median": 53.0
+    },
+    {
+      "empty": "C8",
+      "final": "C4",
+      "minimum": 30,
+      "median": 55.0
+    },
+    {
+      "empty": "C8",
+      "final": "C5",
+      "minimum": 33,
+      "median": 54.0
+    },
+    {
+      "empty": "C8",
+      "final": "C6",
+      "minimum": 28,
+      "median": 53.0
+    },
+    {
+      "empty": "C8",
+      "final": "C7",
+      "minimum": 30,
+      "median": 51.0
+    },
+    {
+      "empty": "C8",
+      "final": "C9",
+      "minimum": 28,
+      "median": 53.0
+    },
+    {
+      "empty": "C9",
+      "final": "C1",
+      "minimum": 29,
+      "median": 51.0
+    },
+    {
+      "empty": "C9",
+      "final": "C2",
+      "minimum": 31,
+      "median": 51.0
+    },
+    {
+      "empty": "C9",
+      "final": "C3",
+      "minimum": 30,
+      "median": 50.0
+    },
+    {
+      "empty": "C9",
+      "final": "C4",
+      "minimum": 30,
+      "median": 53.0
+    },
+    {
+      "empty": "C9",
+      "final": "C5",
+      "minimum": 33,
+      "median": 52.0
+    },
+    {
+      "empty": "C9",
+      "final": "C6",
+      "minimum": 28,
+      "median": 50.0
+    },
+    {
+      "empty": "C9",
+      "final": "C7",
+      "minimum": 30,
+      "median": 49.0
+    },
+    {
+      "empty": "C9",
+      "final": "C8",
+      "minimum": 31,
+      "median": 52.0
+    }
+  ],
+  "minutes_saved_for_same_order": {
+    "0": 720,
+    "2": 720,
+    "4": 2160,
+    "5": 720,
+    "6": 720
+  }
+}

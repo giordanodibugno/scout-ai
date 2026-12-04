@@ -1,0 +1,14 @@
+[project]
+name = "scout-ai"
+version = "0.1.0"
+description = "Simulazione e progettazione di giochi scout con metodi di intelligenza artificiale"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = []
+
+[project.scripts]
+scout-ai = "scout_ai:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"

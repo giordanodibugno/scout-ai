@@ -1,0 +1,96 @@
+{
+  "bases": {
+    "A": "C3",
+    "B": "C1",
+    "C": "C5",
+    "D": "C4",
+    "E": "C6",
+    "G": "C9",
+    "H": "C2",
+    "F": "C7"
+  },
+  "seed": 100,
+  "deadline": 55,
+  "policies": [
+    "nearest",
+    "random",
+    "mcts"
+  ],
+  "editor": {
+    "items": [
+      "timbro_A",
+      "timbro_B",
+      "timbro_C",
+      "timbro_D",
+      "timbro_E",
+      "timbro_G",
+      "timbro_H"
+    ],
+    "starting_items": [],
+    "rules": {
+      "A": {
+        "required_items": [],
+        "consumed_items": [],
+        "reward_items": [
+          "timbro_A"
+        ]
+      },
+      "B": {
+        "required_items": [],
+        "consumed_items": [],
+        "reward_items": [
+          "timbro_B"
+        ]
+      },
+      "C": {
+        "required_items": [],
+        "consumed_items": [],
+        "reward_items": [
+          "timbro_C"
+        ]
+      },
+      "D": {
+        "required_items": [],
+        "consumed_items": [],
+        "reward_items": [
+          "timbro_D"
+        ]
+      },
+      "E": {
+        "required_items": [],
+        "consumed_items": [],
+        "reward_items": [
+          "timbro_E"
+        ]
+      },
+      "G": {
+        "required_items": [],
+        "consumed_items": [],
+        "reward_items": [
+          "timbro_G"
+        ]
+      },
+      "H": {
+        "required_items": [],
+        "consumed_items": [],
+        "reward_items": [
+          "timbro_H"
+        ]
+      },
+      "F": {
+        "required_items": [
+          "timbro_A",
+          "timbro_B",
+          "timbro_C",
+          "timbro_D",
+          "timbro_E",
+          "timbro_G",
+          "timbro_H"
+        ],
+        "consumed_items": [],
+        "reward_items": []
+      }
+    },
+    "final_prerequisites": []
+  }
+}

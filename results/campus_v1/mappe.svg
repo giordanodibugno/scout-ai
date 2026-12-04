@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 330" role="img" aria-label="Tre mappe delle istanze del campus">
+<style>text{font:14px Arial,sans-serif;fill:#26362c}.title{font-size:18px;font-weight:bold}.site{fill:white;text-anchor:middle;font-weight:bold}</style>
+<rect width="1040" height="330" fill="#fcfcf8"/>
+<text class="title" x="20" y="27">Strategie · un varco</text>
+<text x="20" y="51">Buono → mappa → codice → E → F</text>
+<g stroke="#b6c1b8" stroke-width="3">
+<path d="M50 97 L92 97"/>
+<path d="M50 97 L50 139"/>
+<path d="M50 139 L92 139"/>
+<path d="M50 139 L50 181"/>
+<path d="M50 181 L92 181"/>
+<path d="M50 181 L50 223"/>
+<path d="M50 223 L92 223"/>
+<path d="M50 223 L50 265"/>
+<path d="M50 265 L92 265"/>
+<path d="M92 97 L134 97"/>
+<path d="M92 97 L92 139"/>
+<path d="M92 139 L134 139"/>
+<path d="M92 139 L92 181"/>
+<path d="M92 181 L134 181"/>
+<path d="M92 181 L92 223"/>
+<path d="M92 223 L134 223"/>
+<path d="M92 223 L92 265"/>
+<path d="M92 265 L134 265"/>
+<path d="M134 97 L134 139"/>
+<path d="M134 139 L134 181"/>
+<path d="M134 181 L176 181"/>
+<path d="M134 181 L134 223"/>
+<path d="M134 223 L134 265"/>
+<path d="M176 97 L218 97"/>
+<path d="M176 97 L176 139"/>
+<path d="M176 139 L218 139"/>
+<path d="M176 139 L176 181"/>
+<path d="M176 181 L218 181"/>
+<path d="M176 181 L176 223"/>
+<path d="M176 223 L218 223"/>
+<path d="M176 223 L176 265"/>
+<path d="M176 265 L218 265"/>
+<path d="M218 97 L260 97"/>
+<path d="M218 97 L218 139"/>
+<path d="M218 139 L260 139"/>
+<path d="M218 139 L218 181"/>
+<path d="M218 181 L260 181"/>
+<path d="M218 181 L218 223"/>
+<path d="M218 223 L260 223"/>
+<path d="M218 223 L218 265"/>
+<path d="M218 265 L260 265"/>
+<path d="M260 97 L302 97"/>
+<path d="M260 97 L260 139"/>
+<path d="M260 139 L302 139"/>
+<path d="M260 139 L260 181"/>
+<path d="M260 181 L302 181"/>
+<path d="M260 181 L260 223"/>
+<path d="M260 223 L302 223"/>
+<path d="M260 223 L260 265"/>
+<path d="M260 265 L302 265"/>
+<path d="M302 97 L302 139"/>
+<path d="M302 139 L302 181"/>
+<path d="M302 181 L302 223"/>
+<path d="M302 223 L302 265"/>
+</g>
+<circle cx="92" cy="97" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="92" cy="181" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="92" cy="265" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="134" cy="139" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="134" cy="223" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="176" cy="97" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="176" cy="265" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="218" cy="139" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="218" cy="223" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="260" cy="97" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="260" cy="265" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="302" cy="181" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="50" cy="181" r="11" fill="#a24f24"/><text class="site" x="50" y="186">P</text>
+<circle cx="92" cy="181" r="11" fill="#245842"/><text class="site" x="92" y="186">A</text>
+<circle cx="176" cy="97" r="11" fill="#245842"/><text class="site" x="176" y="102">B</text>
+<circle cx="92" cy="97" r="11" fill="#245842"/><text class="site" x="92" y="102">C</text>
+<circle cx="218" cy="139" r="11" fill="#245842"/><text class="site" x="218" y="144">D</text>
+<circle cx="260" cy="265" r="11" fill="#245842"/><text class="site" x="260" y="270">E</text>
+<circle cx="302" cy="181" r="11" fill="#245842"/><text class="site" x="302" y="186">F</text>
+<text class="title" x="365" y="27">Disposizione mediana</text>
+<text x="365" y="51">A → B → C → D → E → F · 23 min di cammino</text>
+<g stroke="#b6c1b8" stroke-width="3">
+<path d="M395 97 L437 97"/>
+<path d="M395 97 L395 139"/>
+<path d="M395 139 L437 139"/>
+<path d="M395 139 L395 181"/>
+<path d="M395 181 L437 181"/>
+<path d="M395 181 L395 223"/>
+<path d="M395 223 L437 223"/>
+<path d="M395 223 L395 265"/>
+<path d="M395 265 L437 265"/>
+<path d="M437 97 L479 97"/>
+<path d="M437 97 L437 139"/>
+<path d="M437 139 L479 139"/>
+<path d="M437 139 L437 181"/>
+<path d="M437 181 L479 181"/>
+<path d="M437 181 L437 223"/>
+<path d="M437 223 L479 223"/>
+<path d="M437 223 L437 265"/>
+<path d="M437 265 L479 265"/>
+<path d="M479 97 L521 97"/>
+<path d="M479 97 L479 139"/>
+<path d="M479 139 L479 181"/>
+<path d="M479 181 L479 223"/>
+<path d="M479 223 L479 265"/>
+<path d="M479 265 L521 265"/>
+<path d="M521 97 L563 97"/>
+<path d="M521 97 L521 139"/>
+<path d="M521 139 L563 139"/>
+<path d="M521 139 L521 181"/>
+<path d="M521 181 L563 181"/>
+<path d="M521 181 L521 223"/>
+<path d="M521 223 L563 223"/>
+<path d="M521 223 L521 265"/>
+<path d="M521 265 L563 265"/>
+<path d="M563 97 L605 97"/>
+<path d="M563 97 L563 139"/>
+<path d="M563 139 L605 139"/>
+<path d="M563 139 L563 181"/>
+<path d="M563 181 L605 181"/>
+<path d="M563 181 L563 223"/>
+<path d="M563 223 L605 223"/>
+<path d="M563 223 L563 265"/>
+<path d="M563 265 L605 265"/>
+<path d="M605 97 L647 97"/>
+<path d="M605 97 L605 139"/>
+<path d="M605 139 L647 139"/>
+<path d="M605 139 L605 181"/>
+<path d="M605 181 L647 181"/>
+<path d="M605 181 L605 223"/>
+<path d="M605 223 L647 223"/>
+<path d="M605 223 L605 265"/>
+<path d="M605 265 L647 265"/>
+<path d="M647 97 L647 139"/>
+<path d="M647 139 L647 181"/>
+<path d="M647 181 L647 223"/>
+<path d="M647 223 L647 265"/>
+</g>
+<circle cx="437" cy="97" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="437" cy="181" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="437" cy="265" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="479" cy="139" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="479" cy="223" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="521" cy="97" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="521" cy="265" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="563" cy="139" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="563" cy="223" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="605" cy="97" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="605" cy="265" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="647" cy="181" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="395" cy="181" r="11" fill="#a24f24"/><text class="site" x="395" y="186">P</text>
+<circle cx="479" cy="139" r="11" fill="#245842"/><text class="site" x="479" y="144">A</text>
+<circle cx="563" cy="223" r="11" fill="#245842"/><text class="site" x="563" y="228">B</text>
+<circle cx="605" cy="265" r="11" fill="#245842"/><text class="site" x="605" y="270">C</text>
+<circle cx="479" cy="223" r="11" fill="#245842"/><text class="site" x="479" y="228">D</text>
+<circle cx="521" cy="265" r="11" fill="#245842"/><text class="site" x="521" y="270">E</text>
+<circle cx="605" cy="97" r="11" fill="#245842"/><text class="site" x="605" y="102">F</text>
+<text class="title" x="710" y="27">Cammino minimo globale</text>
+<text x="710" y="51">A → B → C → D → E → F · 11 min di cammino</text>
+<g stroke="#b6c1b8" stroke-width="3">
+<path d="M740 97 L782 97"/>
+<path d="M740 97 L740 139"/>
+<path d="M740 139 L782 139"/>
+<path d="M740 139 L740 181"/>
+<path d="M740 181 L782 181"/>
+<path d="M740 181 L740 223"/>
+<path d="M740 223 L782 223"/>
+<path d="M740 223 L740 265"/>
+<path d="M740 265 L782 265"/>
+<path d="M782 97 L824 97"/>
+<path d="M782 97 L782 139"/>
+<path d="M782 139 L824 139"/>
+<path d="M782 139 L782 181"/>
+<path d="M782 181 L824 181"/>
+<path d="M782 181 L782 223"/>
+<path d="M782 223 L824 223"/>
+<path d="M782 223 L782 265"/>
+<path d="M782 265 L824 265"/>
+<path d="M824 97 L866 97"/>
+<path d="M824 97 L824 139"/>
+<path d="M824 139 L824 181"/>
+<path d="M824 181 L824 223"/>
+<path d="M824 223 L824 265"/>
+<path d="M824 265 L866 265"/>
+<path d="M866 97 L908 97"/>
+<path d="M866 97 L866 139"/>
+<path d="M866 139 L908 139"/>
+<path d="M866 139 L866 181"/>
+<path d="M866 181 L908 181"/>
+<path d="M866 181 L866 223"/>
+<path d="M866 223 L908 223"/>
+<path d="M866 223 L866 265"/>
+<path d="M866 265 L908 265"/>
+<path d="M908 97 L950 97"/>
+<path d="M908 97 L908 139"/>
+<path d="M908 139 L950 139"/>
+<path d="M908 139 L908 181"/>
+<path d="M908 181 L950 181"/>
+<path d="M908 181 L908 223"/>
+<path d="M908 223 L950 223"/>
+<path d="M908 223 L908 265"/>
+<path d="M908 265 L950 265"/>
+<path d="M950 97 L992 97"/>
+<path d="M950 97 L950 139"/>
+<path d="M950 139 L992 139"/>
+<path d="M950 139 L950 181"/>
+<path d="M950 181 L992 181"/>
+<path d="M950 181 L950 223"/>
+<path d="M950 223 L992 223"/>
+<path d="M950 223 L950 265"/>
+<path d="M950 265 L992 265"/>
+<path d="M992 97 L992 139"/>
+<path d="M992 139 L992 181"/>
+<path d="M992 181 L992 223"/>
+<path d="M992 223 L992 265"/>
+</g>
+<circle cx="782" cy="97" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="782" cy="181" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="782" cy="265" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="824" cy="139" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="824" cy="223" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="866" cy="97" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="866" cy="265" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="908" cy="139" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="908" cy="223" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="950" cy="97" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="950" cy="265" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="992" cy="181" r="5" fill="white" stroke="#546d60" stroke-width="2"/>
+<circle cx="740" cy="181" r="11" fill="#a24f24"/><text class="site" x="740" y="186">P</text>
+<circle cx="782" cy="181" r="11" fill="#245842"/><text class="site" x="782" y="186">A</text>
+<circle cx="782" cy="97" r="11" fill="#245842"/><text class="site" x="782" y="102">B</text>
+<circle cx="824" cy="139" r="11" fill="#245842"/><text class="site" x="824" y="144">C</text>
+<circle cx="824" cy="223" r="11" fill="#245842"/><text class="site" x="824" y="228">D</text>
+<circle cx="866" cy="265" r="11" fill="#245842"/><text class="site" x="866" y="270">E</text>
+<circle cx="782" cy="265" r="11" fill="#245842"/><text class="site" x="782" y="270">F</text>
+<text x="20" y="312">P = partenza. Cerchio vuoto = sito libero. Ogni strada vale un minuto. La recinzione permette solo i collegamenti disegnati.</text>
+</svg>

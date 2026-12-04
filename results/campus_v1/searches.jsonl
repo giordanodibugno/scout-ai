@@ -1,0 +1,9 @@
+{"method":"local","seed":null,"start":["2,1","4,3","5,4","2,3","3,4","5,0"],"best":["2,1","4,3","5,4","2,3","3,4","5,0"],"walk":23,"completed":0,"evaluations":37,"queue":45}
+{"method":"random","seed":0,"start":["2,1","4,3","5,4","2,3","3,4","5,0"],"best":["1,2","2,3","1,4","4,1","4,3","5,4"],"walk":15,"completed":2,"evaluations":70,"queue":45}
+{"method":"random","seed":1,"start":["2,1","4,3","5,4","2,3","3,4","5,0"],"best":["1,2","1,0","2,3","5,4","4,3","4,1"],"walk":15,"completed":2,"evaluations":70,"queue":45}
+{"method":"random","seed":2,"start":["2,1","4,3","5,4","2,3","3,4","5,0"],"best":["2,3","2,1","1,0","4,1","5,0","5,4"],"walk":17,"completed":1,"evaluations":70,"queue":45}
+{"method":"random","seed":3,"start":["2,1","4,3","5,4","2,3","3,4","5,0"],"best":["2,1","1,0","4,1","4,3","3,4","2,3"],"walk":15,"completed":2,"evaluations":70,"queue":45}
+{"method":"annealing","seed":0,"start":["2,1","4,3","5,4","2,3","3,4","5,0"],"best":["6,2","1,4","1,0","4,3","1,2","2,1"],"walk":35,"completed":0,"evaluations":70,"queue":42}
+{"method":"annealing","seed":1,"start":["2,1","4,3","5,4","2,3","3,4","5,0"],"best":["1,2","2,3","3,4","4,3","4,1","3,0"],"walk":11,"completed":3,"evaluations":70,"queue":45}
+{"method":"annealing","seed":2,"start":["2,1","4,3","5,4","2,3","3,4","5,0"],"best":["1,0","3,0","4,1","6,2","5,4","4,3"],"walk":15,"completed":2,"evaluations":70,"queue":45}
+{"method":"annealing","seed":3,"start":["2,1","4,3","5,4","2,3","3,4","5,0"],"best":["1,0","1,2","4,3","6,2","1,4","3,4"],"walk":23,"completed":0,"evaluations":70,"queue":45}

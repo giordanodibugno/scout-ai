@@ -1,0 +1,168 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-labelledby="title desc" xmlns="http://www.w3.org/2000/svg" width="594mm" height="841mm" viewBox="0 0 594 841" role="img">
+  <title id="title">Scout AI. Un gioco scout ai Passi</title>
+  <desc id="desc">Sette timbri ai Passi. Cammino e attese con tre strategie a ordine libero. Spostando la finale da C7 a C8 si accorciano 4.320 dei 5.040 ordini.</desc>
+  <g id="intestazione">
+    <text x="21" y="22" font-family="Arial" font-size="9.3" font-weight="bold" font-style="normal" text-anchor="start" fill="#155844">Scout AI</text>
+    <text x="573" y="22" font-family="Arial" font-size="7.1" font-weight="normal" font-style="normal" text-anchor="end" fill="#45564e">Università di Pisa  /  Artificial Intelligence Fundamentals  /  2026–27</text>
+    <line x1="21" y1="30" x2="573" y2="30" stroke="#212925" stroke-width="0.65" />
+    <text x="20" y="70" font-family="Georgia" font-size="31" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">Un gioco scout ai Passi</text>
+    <text x="21" y="94" font-family="Arial" font-size="9.3" font-weight="bold" font-style="normal" text-anchor="start" fill="#212925">Giordano Di Bugno</text>
+    <text x="21" y="118" font-family="Georgia" font-size="10.2" font-weight="normal" font-style="italic" text-anchor="start" fill="#212925">Quattro pattuglie, sette timbri da raccogliere in ordine libero e una base finale.</text>
+    <text x="21" y="132" font-family="Georgia" font-size="10.2" font-weight="normal" font-style="italic" text-anchor="start" fill="#212925">Ho simulato il gioco nel quartiere I Passi, a Pisa, prima di proporlo al gruppo.</text>
+  </g>
+  <g id="strategie">
+    <line x1="21" y1="154" x2="573" y2="154" stroke="#155844" stroke-width="0.85" />
+    <text x="21" y="178" font-family="Georgia" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" fill="#155844">Come sceglie la pattuglia la prossima meta?</text>
+    <text x="21" y="205" font-family="Arial" font-size="10" font-weight="bold" font-style="normal" text-anchor="start" fill="#212925">Sette basi, 5.040 ordini possibili</text>
+    <text x="21" y="225" font-family="Arial" font-size="8.45" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">Si può scegliere la base più vicina, estrarne</text>
+    <text x="21" y="237" font-family="Arial" font-size="8.45" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">una a sorte o simulare le mosse successive</text>
+    <text x="21" y="249" font-family="Arial" font-size="8.45" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">con Monte Carlo Tree Search (MCTS).</text>
+    <text x="21" y="278" font-family="Arial" font-size="10" font-weight="bold" font-style="normal" text-anchor="start" fill="#212925">Che cosa succede alle code?</text>
+    <text x="21" y="298" font-family="Arial" font-size="8.45" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">Scegliendo a sorte, le pattuglie si separano.</text>
+    <text x="21" y="310" font-family="Arial" font-size="8.45" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">In media risparmiano 3 minuti di fila,</text>
+    <text x="21" y="322" font-family="Arial" font-size="8.45" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">ma camminano quasi 18 minuti in più rispetto</text>
+    <text x="21" y="334" font-family="Arial" font-size="8.45" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">alla strategia della base più vicina.</text>
+    <text x="284" y="205" font-family="Arial" font-size="10" font-weight="bold" font-style="normal" text-anchor="start" fill="#212925">Minuti medi per pattuglia</text>
+    <text x="284" y="223" font-family="Arial" font-size="8" font-weight="normal" font-style="normal" text-anchor="start" fill="#45564e">Finale in C7 · Scadenza di 100 minuti</text>
+    <text x="284" y="244" font-family="Arial" font-size="8" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">Strategia</text>
+    <text x="475" y="244" font-family="Arial" font-size="8" font-weight="normal" font-style="normal" text-anchor="end" fill="#212925">Cammino</text>
+    <text x="563" y="244" font-family="Arial" font-size="8" font-weight="normal" font-style="normal" text-anchor="end" fill="#212925">In coda</text>
+    <line x1="284" y1="250" x2="573" y2="250" stroke="#212925" stroke-width="0.48" />
+    <text x="284" y="270" font-family="Arial" font-size="9.3" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">Base più vicina</text>
+    <text x="475" y="270" font-family="Arial" font-size="10" font-weight="normal" font-style="normal" text-anchor="end" fill="#212925">33,00</text>
+    <text x="563" y="270" font-family="Arial" font-size="10" font-weight="normal" font-style="normal" text-anchor="end" fill="#212925">4,50</text>
+    <line x1="284" y1="275" x2="573" y2="275" stroke="#aab5aa" stroke-width="0.48" />
+    <text x="284" y="292" font-family="Arial" font-size="9.3" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">Casuale</text>
+    <text x="475" y="292" font-family="Arial" font-size="10" font-weight="normal" font-style="normal" text-anchor="end" fill="#212925">50,88</text>
+    <text x="563" y="292" font-family="Arial" font-size="10" font-weight="bold" font-style="normal" text-anchor="end" fill="#155844">1,44</text>
+    <line x1="284" y1="297" x2="573" y2="297" stroke="#aab5aa" stroke-width="0.48" />
+    <text x="284" y="314" font-family="Arial" font-size="9.3" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">MCTS</text>
+    <text x="475" y="314" font-family="Arial" font-size="10" font-weight="bold" font-style="normal" text-anchor="end" fill="#155844">31,69</text>
+    <text x="563" y="314" font-family="Arial" font-size="10" font-weight="normal" font-style="normal" text-anchor="end" fill="#212925">2,91</text>
+    <line x1="284" y1="319" x2="573" y2="319" stroke="#aab5aa" stroke-width="0.48" />
+    <text x="284" y="339" font-family="Georgia" font-size="8.4" font-weight="normal" font-style="italic" text-anchor="start" fill="#45564e">L’ultima pattuglia arriva in media al minuto 55</text>
+    <text x="284" y="351" font-family="Georgia" font-size="8.4" font-weight="normal" font-style="italic" text-anchor="start" fill="#45564e">con MCTS, al 59 scegliendo la base più vicina.</text>
+  </g>
+  <g id="posizioni">
+    <line x1="21" y1="369" x2="573" y2="369" stroke="#155844" stroke-width="0.85" />
+    <text x="21" y="393" font-family="Georgia" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" fill="#155844">Dove conviene collocare le basi?</text>
+    <text x="21" y="416" font-family="Arial" font-size="10" font-weight="bold" font-style="normal" text-anchor="start" fill="#212925">La stessa missione, una sola base da spostare</text>
+    <text x="21" y="434" font-family="Arial" font-size="8.35" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">Otto basi occupano nove siti. Fra gli otto spostamenti possibili scegliamo di portare la finale F da C7 a C8.</text>
+  </g>
+  <g id="mappa">
+    <line x1="95.26" y1="473.28" x2="133.1" y2="473.28" stroke="#88978c" stroke-width="1.1" />
+    <line x1="133.1" y1="473.28" x2="149.52" y2="473.28" stroke="#88978c" stroke-width="1.1" />
+    <line x1="149.52" y1="473.28" x2="166.66" y2="473.28" stroke="#88978c" stroke-width="1.1" />
+    <line x1="166.66" y1="473.28" x2="221.64" y2="473.28" stroke="#88978c" stroke-width="1.1" />
+    <line x1="221.64" y1="473.28" x2="250.91" y2="473.28" stroke="#88978c" stroke-width="1.1" />
+    <line x1="95.26" y1="522.55" x2="149.52" y2="522.55" stroke="#88978c" stroke-width="1.1" />
+    <line x1="149.52" y1="522.55" x2="198.08" y2="522.55" stroke="#88978c" stroke-width="1.1" />
+    <line x1="198.08" y1="522.55" x2="221.64" y2="522.55" stroke="#88978c" stroke-width="1.1" />
+    <line x1="221.64" y1="522.55" x2="250.91" y2="522.55" stroke="#88978c" stroke-width="1.1" />
+    <line x1="31.0" y1="555.39" x2="73.84" y2="555.39" stroke="#88978c" stroke-width="1.1" />
+    <line x1="73.84" y1="555.39" x2="95.26" y2="555.39" stroke="#88978c" stroke-width="1.1" />
+    <line x1="73.84" y1="578.24" x2="95.26" y2="578.24" stroke="#88978c" stroke-width="1.1" />
+    <line x1="73.84" y1="590.38" x2="85.26" y2="590.38" stroke="#88978c" stroke-width="1.1" />
+    <line x1="85.26" y1="590.38" x2="85.26" y2="586.81" stroke="#88978c" stroke-width="1.1" />
+    <line x1="85.26" y1="586.81" x2="95.26" y2="586.81" stroke="#88978c" stroke-width="1.1" />
+    <line x1="95.26" y1="586.81" x2="137.39" y2="586.81" stroke="#88978c" stroke-width="1.1" />
+    <line x1="137.39" y1="586.81" x2="149.52" y2="586.81" stroke="#88978c" stroke-width="1.1" />
+    <line x1="149.52" y1="586.81" x2="198.08" y2="586.81" stroke="#88978c" stroke-width="1.1" />
+    <line x1="198.08" y1="586.81" x2="236.63" y2="586.81" stroke="#88978c" stroke-width="1.1" />
+    <line x1="236.63" y1="586.81" x2="236.63" y2="597.52" stroke="#88978c" stroke-width="1.1" />
+    <line x1="31.0" y1="645.36" x2="95.26" y2="645.36" stroke="#88978c" stroke-width="1.1" />
+    <line x1="95.26" y1="645.36" x2="137.39" y2="645.36" stroke="#88978c" stroke-width="1.1" />
+    <line x1="137.39" y1="645.36" x2="218.07" y2="645.36" stroke="#88978c" stroke-width="1.1" />
+    <line x1="31.0" y1="555.39" x2="31.0" y2="645.36" stroke="#88978c" stroke-width="1.1" />
+    <line x1="73.84" y1="555.39" x2="73.84" y2="578.24" stroke="#88978c" stroke-width="1.1" />
+    <line x1="73.84" y1="578.24" x2="73.84" y2="590.38" stroke="#88978c" stroke-width="1.1" />
+    <line x1="73.84" y1="590.38" x2="73.84" y2="626.08" stroke="#88978c" stroke-width="1.1" />
+    <line x1="73.84" y1="626.08" x2="59.56" y2="626.08" stroke="#88978c" stroke-width="1.1" />
+    <line x1="95.26" y1="473.28" x2="95.26" y2="522.55" stroke="#88978c" stroke-width="1.1" />
+    <line x1="95.26" y1="522.55" x2="95.26" y2="555.39" stroke="#88978c" stroke-width="1.1" />
+    <line x1="95.26" y1="555.39" x2="95.26" y2="578.24" stroke="#88978c" stroke-width="1.1" />
+    <line x1="95.26" y1="578.24" x2="95.26" y2="586.81" stroke="#88978c" stroke-width="1.1" />
+    <line x1="95.26" y1="586.81" x2="95.26" y2="645.36" stroke="#88978c" stroke-width="1.1" />
+    <line x1="149.52" y1="473.28" x2="149.52" y2="522.55" stroke="#88978c" stroke-width="1.1" />
+    <line x1="149.52" y1="522.55" x2="149.52" y2="547.54" stroke="#88978c" stroke-width="1.1" />
+    <line x1="149.52" y1="547.54" x2="149.52" y2="586.81" stroke="#88978c" stroke-width="1.1" />
+    <line x1="221.64" y1="473.28" x2="221.64" y2="496.13" stroke="#88978c" stroke-width="1.1" />
+    <line x1="221.64" y1="496.13" x2="221.64" y2="522.55" stroke="#88978c" stroke-width="1.1" />
+    <line x1="198.08" y1="522.55" x2="198.08" y2="586.81" stroke="#88978c" stroke-width="1.1" />
+    <line x1="137.39" y1="586.81" x2="137.39" y2="621.8" stroke="#88978c" stroke-width="1.1" />
+    <line x1="137.39" y1="621.8" x2="137.39" y2="645.36" stroke="#88978c" stroke-width="1.1" />
+    <line x1="250.91" y1="469.0" x2="250.91" y2="473.28" stroke="#88978c" stroke-width="1.1" />
+    <line x1="250.91" y1="473.28" x2="250.91" y2="522.55" stroke="#88978c" stroke-width="1.1" />
+    <line x1="250.91" y1="522.55" x2="250.91" y2="597.52" stroke="#88978c" stroke-width="1.1" />
+    <line x1="236.63" y1="597.52" x2="250.91" y2="597.52" stroke="#88978c" stroke-width="1.1" />
+    <line x1="250.91" y1="597.52" x2="250.91" y2="645.36" stroke="#88978c" stroke-width="1.1" />
+    <line x1="250.91" y1="645.36" x2="218.07" y2="645.36" stroke="#88978c" stroke-width="1.1" />
+    <circle cx="31.0" cy="555.39" r="7.6" fill="#212925" />
+    <text x="31.0" y="557.84" font-family="Arial" font-size="6.6" font-weight="bold" font-style="normal" text-anchor="middle" fill="#ffffff">P</text>
+    <circle cx="133.1" cy="473.28" r="1.6" fill="#45564e" />
+    <text x="130.6" y="469.67999999999995" font-family="Arial" font-size="6.8" font-weight="normal" font-style="normal" text-anchor="end" fill="#45564e">C1</text>
+    <circle cx="166.66" cy="473.28" r="1.6" fill="#45564e" />
+    <text x="164.16" y="469.67999999999995" font-family="Arial" font-size="6.8" font-weight="normal" font-style="normal" text-anchor="end" fill="#45564e">C2</text>
+    <circle cx="221.64" cy="496.13" r="1.6" fill="#45564e" />
+    <text x="219.14" y="492.53" font-family="Arial" font-size="6.8" font-weight="normal" font-style="normal" text-anchor="end" fill="#45564e">C3</text>
+    <circle cx="149.52" cy="547.54" r="1.6" fill="#45564e" />
+    <text x="147.02" y="543.9399999999999" font-family="Arial" font-size="6.8" font-weight="normal" font-style="normal" text-anchor="end" fill="#45564e">C4</text>
+    <circle cx="85.26" cy="586.81" r="1.6" fill="#45564e" />
+    <text x="82.76" y="583.2099999999999" font-family="Arial" font-size="6.8" font-weight="normal" font-style="normal" text-anchor="end" fill="#45564e">C5</text>
+    <circle cx="236.63" cy="597.52" r="1.6" fill="#45564e" />
+    <text x="234.13" y="593.92" font-family="Arial" font-size="6.8" font-weight="normal" font-style="normal" text-anchor="end" fill="#45564e">C6</text>
+    <circle cx="59.56" cy="626.08" r="7.6" fill="#954329" />
+    <text x="59.56" y="628.5300000000001" font-family="Arial" font-size="6.6" font-weight="bold" font-style="normal" text-anchor="middle" fill="#ffffff">C7</text>
+    <circle cx="137.39" cy="621.8" r="7.6" fill="#155844" />
+    <text x="137.39" y="624.25" font-family="Arial" font-size="6.6" font-weight="bold" font-style="normal" text-anchor="middle" fill="#ffffff">C8</text>
+    <circle cx="218.07" cy="645.36" r="1.6" fill="#45564e" />
+    <text x="215.57" y="641.76" font-family="Arial" font-size="6.8" font-weight="normal" font-style="normal" text-anchor="end" fill="#45564e">C9</text>
+    <text x="21" y="668" font-family="Georgia" font-size="8" font-weight="normal" font-style="italic" text-anchor="start" fill="#45564e">P indica la partenza. La finale passa da C7 a C8.</text>
+    <text x="21" y="681" font-family="Georgia" font-size="8" font-weight="normal" font-style="italic" text-anchor="start" fill="#45564e">Rete dei Passi · 33 nodi e 43 collegamenti.</text>
+  </g>
+  <g id="confronto-posizioni">
+    <text x="284" y="468" font-family="Georgia" font-size="14.8" font-weight="normal" font-style="normal" text-anchor="start" fill="#155844">4.320 giri più brevi su 5.040</text>
+    <text x="284" y="488" font-family="Arial" font-size="8.6" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">A parità di ordine cambia solo l’ultimo tratto.</text>
+    <text x="284" y="499" font-family="Arial" font-size="8.6" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">Da sei penultime basi su sette si accorcia,</text>
+    <text x="284" y="510" font-family="Arial" font-size="8.6" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">dalla settima la distanza è uguale.</text>
+    <text x="284" y="538" font-family="Arial" font-size="9.7" font-weight="bold" font-style="normal" text-anchor="start" fill="#212925">Arrivi medi entro 55 minuti, su quattro pattuglie</text>
+    <text x="284" y="557" font-family="Arial" font-size="8" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">Strategia</text>
+    <text x="473" y="557" font-family="Arial" font-size="8" font-weight="normal" font-style="normal" text-anchor="end" fill="#212925">F in C7</text>
+    <text x="563" y="557" font-family="Arial" font-size="8" font-weight="normal" font-style="normal" text-anchor="end" fill="#212925">F in C8</text>
+    <line x1="284" y1="562" x2="573" y2="562" stroke="#212925" stroke-width="0.48" />
+    <text x="284" y="579" font-family="Arial" font-size="9" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">Base più vicina</text>
+    <text x="473" y="579" font-family="Arial" font-size="10" font-weight="normal" font-style="normal" text-anchor="end" fill="#212925">2</text>
+    <text x="563" y="579" font-family="Arial" font-size="10" font-weight="bold" font-style="normal" text-anchor="end" fill="#155844">4</text>
+    <line x1="284" y1="584" x2="573" y2="584" stroke="#aab5aa" stroke-width="0.48" />
+    <text x="284" y="598" font-family="Arial" font-size="9" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">Casuale</text>
+    <text x="473" y="598" font-family="Arial" font-size="10" font-weight="normal" font-style="normal" text-anchor="end" fill="#212925">0,070</text>
+    <text x="563" y="598" font-family="Arial" font-size="10" font-weight="bold" font-style="normal" text-anchor="end" fill="#155844">0,195</text>
+    <line x1="284" y1="603" x2="573" y2="603" stroke="#aab5aa" stroke-width="0.48" />
+    <text x="284" y="617" font-family="Arial" font-size="9" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">MCTS</text>
+    <text x="473" y="617" font-family="Arial" font-size="10" font-weight="normal" font-style="normal" text-anchor="end" fill="#212925">1,625</text>
+    <text x="563" y="617" font-family="Arial" font-size="10" font-weight="bold" font-style="normal" text-anchor="end" fill="#155844">2,875</text>
+    <line x1="284" y1="622" x2="573" y2="622" stroke="#aab5aa" stroke-width="0.48" />
+    <text x="284" y="646" font-family="Georgia" font-size="8.3" font-weight="normal" font-style="italic" text-anchor="start" fill="#45564e">Con la base più vicina, l’ultima tappa parte da C9.</text>
+    <text x="284" y="658" font-family="Georgia" font-size="8.3" font-weight="normal" font-style="italic" text-anchor="start" fill="#45564e">Il tragitto scende da 9 a 3 minuti e tutte rientrano</text>
+    <text x="284" y="670" font-family="Georgia" font-size="8.3" font-weight="normal" font-style="italic" text-anchor="start" fill="#45564e">entro il tempo del gioco.</text>
+  </g>
+  <g id="metodo">
+    <line x1="21" y1="698" x2="573" y2="698" stroke="#155844" stroke-width="0.85" />
+    <text x="21" y="720" font-family="Georgia" font-size="12.8" font-weight="normal" font-style="normal" text-anchor="start" fill="#155844">Come abbiamo verificato i risultati</text>
+    <text x="21" y="741" font-family="Arial" font-size="9" font-weight="bold" font-style="normal" text-anchor="start" fill="#212925">548 partite sullo stesso grafo</text>
+    <text x="306" y="741" font-family="Arial" font-size="9" font-weight="bold" font-style="normal" text-anchor="start" fill="#212925">Come abbiamo scelto il sito</text>
+    <text x="21" y="757.0" font-family="Arial" font-size="7.55" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">In ogni condizione abbiamo giocato una volta con la base</text>
+    <text x="21" y="767.4" font-family="Arial" font-size="7.55" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">più vicina, 128 con Casuale e 8 con MCTS (100</text>
+    <text x="21" y="777.8" font-family="Arial" font-size="7.55" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">iterazioni per scelta). Stessi semi prima e dopo.</text>
+    <text x="21" y="788.2" font-family="Arial" font-size="7.55" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">In 6 degli 8 confronti a 55 minuti MCTS migliora,</text>
+    <text x="21" y="798.6" font-family="Arial" font-size="7.55" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">in uno pareggia e in uno peggiora.</text>
+    <text x="306" y="757.0" font-family="Arial" font-size="7.55" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">A* calcola il tragitto per ogni meta scelta. Per ogni</text>
+    <text x="306" y="767.4" font-family="Arial" font-size="7.55" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">spostamento abbiamo enumerato i 5.040 ordini e</text>
+    <text x="306" y="777.8" font-family="Arial" font-size="7.55" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">confrontato il minimo di cammino, poi la mediana</text>
+    <text x="306" y="788.2" font-family="Arial" font-size="7.55" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">in caso di parità. F è stata scelta prima di simulare</text>
+    <text x="306" y="798.6" font-family="Arial" font-size="7.55" font-weight="normal" font-style="normal" text-anchor="start" fill="#212925">le partite. I tempi sulla mappa sono in minuti interi.</text>
+    <line x1="21" y1="811" x2="573" y2="811" stroke="#212925" stroke-width="0.48" />
+    <text x="21" y="825" font-family="Arial" font-size="7.3" font-weight="normal" font-style="normal" text-anchor="start" fill="#45564e">Una base serve una pattuglia alla volta. Completare tutte le prove richiede 17 minuti, oltre a cammino e attese.</text>
+  </g>
+</svg>

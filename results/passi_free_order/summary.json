@@ -1,0 +1,372 @@
+[
+  {
+    "deadline": 55,
+    "policy": "nearest",
+    "n": 1,
+    "means": [
+      {
+        "completed": 2,
+        "queue": 4.5,
+        "steps": 0,
+        "walk": 32.5
+      },
+      {
+        "completed": 4,
+        "queue": 4.5,
+        "steps": 0,
+        "walk": 27
+      }
+    ],
+    "histograms": [
+      {
+        "2": 1
+      },
+      {
+        "4": 1
+      }
+    ],
+    "paired": {
+      "completed": {
+        "mean": 2,
+        "lower_count": 0,
+        "ties": 0,
+        "higher_count": 1
+      },
+      "queue": {
+        "mean": 0.0,
+        "lower_count": 0,
+        "ties": 1,
+        "higher_count": 0
+      },
+      "walk": {
+        "mean": -5.5,
+        "lower_count": 1,
+        "ties": 0,
+        "higher_count": 0
+      }
+    }
+  },
+  {
+    "deadline": 55,
+    "policy": "random",
+    "n": 128,
+    "means": [
+      {
+        "completed": 0.0703125,
+        "queue": 1.04296875,
+        "steps": 0,
+        "walk": 40.607421875
+      },
+      {
+        "completed": 0.1953125,
+        "queue": 1.046875,
+        "steps": 0,
+        "walk": 40.4921875
+      }
+    ],
+    "histograms": [
+      {
+        "0": 119,
+        "1": 9
+      },
+      {
+        "0": 105,
+        "1": 21,
+        "2": 2
+      }
+    ],
+    "paired": {
+      "completed": {
+        "mean": 0.125,
+        "lower_count": 0,
+        "ties": 113,
+        "higher_count": 15,
+        "interval95": [
+          0.0703125,
+          0.1875
+        ]
+      },
+      "queue": {
+        "mean": 0.00390625,
+        "lower_count": 0,
+        "ties": 126,
+        "higher_count": 2,
+        "interval95": [
+          0.0,
+          0.009765625
+        ]
+      },
+      "walk": {
+        "mean": -0.115234375,
+        "lower_count": 19,
+        "ties": 109,
+        "higher_count": 0,
+        "interval95": [
+          -0.177734375,
+          -0.060546875
+        ]
+      }
+    }
+  },
+  {
+    "deadline": 55,
+    "policy": "mcts",
+    "n": 8,
+    "means": [
+      {
+        "completed": 1.625,
+        "queue": 4.25,
+        "steps": 40385.5,
+        "walk": 34.9375
+      },
+      {
+        "completed": 2.875,
+        "queue": 2.8125,
+        "steps": 44088.25,
+        "walk": 32.25
+      }
+    ],
+    "histograms": [
+      {
+        "1": 5,
+        "2": 1,
+        "3": 2
+      },
+      {
+        "1": 1,
+        "2": 2,
+        "3": 2,
+        "4": 3
+      }
+    ],
+    "paired": {
+      "completed": {
+        "mean": 1.25,
+        "lower_count": 1,
+        "ties": 1,
+        "higher_count": 6,
+        "interval95": [
+          0.375,
+          2.0
+        ]
+      },
+      "queue": {
+        "mean": -1.4375,
+        "lower_count": 7,
+        "ties": 1,
+        "higher_count": 0,
+        "interval95": [
+          -2.1875,
+          -0.78125
+        ]
+      },
+      "walk": {
+        "mean": -2.6875,
+        "lower_count": 7,
+        "ties": 1,
+        "higher_count": 0,
+        "interval95": [
+          -4.125,
+          -1.25
+        ]
+      }
+    }
+  },
+  {
+    "deadline": 100,
+    "policy": "nearest",
+    "n": 1,
+    "means": [
+      {
+        "completed": 4,
+        "last": 59,
+        "queue": 4.5,
+        "steps": 0,
+        "walk": 33
+      },
+      {
+        "completed": 4,
+        "last": 53,
+        "queue": 4.5,
+        "steps": 0,
+        "walk": 27
+      }
+    ],
+    "histograms": [
+      {
+        "4": 1
+      },
+      {
+        "4": 1
+      }
+    ],
+    "paired": {
+      "completed": {
+        "mean": 0,
+        "lower_count": 0,
+        "ties": 1,
+        "higher_count": 0
+      },
+      "last": {
+        "mean": -6,
+        "lower_count": 1,
+        "ties": 0,
+        "higher_count": 0
+      },
+      "queue": {
+        "mean": 0.0,
+        "lower_count": 0,
+        "ties": 1,
+        "higher_count": 0
+      },
+      "walk": {
+        "mean": -6,
+        "lower_count": 1,
+        "ties": 0,
+        "higher_count": 0
+      }
+    }
+  },
+  {
+    "deadline": 100,
+    "policy": "random",
+    "n": 128,
+    "means": [
+      {
+        "completed": 4,
+        "last": 75.6875,
+        "queue": 1.435546875,
+        "steps": 0,
+        "walk": 50.876953125
+      },
+      {
+        "completed": 4,
+        "last": 72,
+        "queue": 1.416015625,
+        "steps": 0,
+        "walk": 47.357421875
+      }
+    ],
+    "histograms": [
+      {
+        "4": 128
+      },
+      {
+        "4": 128
+      }
+    ],
+    "paired": {
+      "completed": {
+        "mean": 0,
+        "lower_count": 0,
+        "ties": 128,
+        "higher_count": 0,
+        "interval95": [
+          0.0,
+          0.0
+        ]
+      },
+      "last": {
+        "mean": -3.6875,
+        "lower_count": 128,
+        "ties": 0,
+        "higher_count": 0,
+        "interval95": [
+          -3.875,
+          -3.5
+        ]
+      },
+      "queue": {
+        "mean": -0.01953125,
+        "lower_count": 39,
+        "ties": 54,
+        "higher_count": 35,
+        "interval95": [
+          -0.09765625,
+          0.056640625
+        ]
+      },
+      "walk": {
+        "mean": -3.51953125,
+        "lower_count": 128,
+        "ties": 0,
+        "higher_count": 0,
+        "interval95": [
+          -3.6875,
+          -3.34765625
+        ]
+      }
+    }
+  },
+  {
+    "deadline": 100,
+    "policy": "mcts",
+    "n": 8,
+    "means": [
+      {
+        "completed": 4,
+        "last": 55,
+        "queue": 2.90625,
+        "steps": 63420.125,
+        "walk": 31.6875
+      },
+      {
+        "completed": 4,
+        "last": 54,
+        "queue": 2.5,
+        "steps": 57422.75,
+        "walk": 30.40625
+      }
+    ],
+    "histograms": [
+      {
+        "4": 8
+      },
+      {
+        "4": 8
+      }
+    ],
+    "paired": {
+      "completed": {
+        "mean": 0,
+        "lower_count": 0,
+        "ties": 8,
+        "higher_count": 0,
+        "interval95": [
+          0.0,
+          0.0
+        ]
+      },
+      "last": {
+        "mean": -1,
+        "lower_count": 5,
+        "ties": 1,
+        "higher_count": 2,
+        "interval95": [
+          -2.0,
+          0.0
+        ]
+      },
+      "queue": {
+        "mean": -0.40625,
+        "lower_count": 4,
+        "ties": 2,
+        "higher_count": 2,
+        "interval95": [
+          -0.9375,
+          0.09375
+        ]
+      },
+      "walk": {
+        "mean": -1.28125,
+        "lower_count": 7,
+        "ties": 0,
+        "higher_count": 1,
+        "interval95": [
+          -1.78125,
+          -0.71875
+        ]
+      }
+    }
+  }
+]

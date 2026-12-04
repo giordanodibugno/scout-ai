@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 1090" role="img" aria-labelledby="title desc">
+<title id="title">Tempi di cammino stimati ai Passi</title>
+<desc id="desc">Secondi per arco. Il tratto C6–C9 cronometrato è evidenziato in blu.</desc>
+<style>text{font-family:Arial,sans-serif}.time{font-size:17px;font-weight:bold;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}.site{fill:white;font-size:15px;font-weight:bold}</style>
+<rect width="1340" height="1090" fill="white"/>
+<polyline points="402,72 614,72" fill="none" stroke="#69766c" stroke-width="5"><title>north_west – C1: 48 s</title></polyline>
+<polyline points="614,72 706,72" fill="none" stroke="#69766c" stroke-width="5"><title>C1 – north_c4: 21 s</title></polyline>
+<polyline points="706,72 802,72" fill="none" stroke="#69766c" stroke-width="5"><title>north_c4 – C2: 22 s</title></polyline>
+<polyline points="802,72 1110,72" fill="none" stroke="#69766c" stroke-width="5"><title>C2 – north_c3: 69 s</title></polyline>
+<polyline points="1110,72 1274,72" fill="none" stroke="#69766c" stroke-width="5"><title>north_c3 – north_east: 37 s</title></polyline>
+<polyline points="402,348 706,348" fill="none" stroke="#69766c" stroke-width="5"><title>porta_west – porta_c4: 69 s</title></polyline>
+<polyline points="706,348 978,348" fill="none" stroke="#69766c" stroke-width="5"><title>porta_c4 – porta_verga: 61 s</title></polyline>
+<polyline points="978,348 1110,348" fill="none" stroke="#69766c" stroke-width="5"><title>porta_verga – porta_c3: 30 s</title></polyline>
+<polyline points="1110,348 1274,348" fill="none" stroke="#69766c" stroke-width="5"><title>porta_c3 – porta_east: 37 s</title></polyline>
+<polyline points="42,532 282,532" fill="none" stroke="#69766c" stroke-width="5"><title>P – start_parish: 54 s</title></polyline>
+<polyline points="282,532 402,532" fill="none" stroke="#69766c" stroke-width="5"><title>start_parish – start_cuoco: 27 s</title></polyline>
+<polyline points="282,660 402,660" fill="none" stroke="#69766c" stroke-width="5"><title>parish_north – cuoco_parish: 27 s</title></polyline>
+<polyline points="282,728 346,728 346,708" fill="none" stroke="#69766c" stroke-width="5"><title>parish_south – C5: 19 s</title></polyline>
+<polyline points="346,708 402,708" fill="none" stroke="#69766c" stroke-width="5"><title>C5 – sanctis_west: 13 s</title></polyline>
+<polyline points="402,708 638,708" fill="none" stroke="#69766c" stroke-width="5"><title>sanctis_west – sanctis_c8: 53 s</title></polyline>
+<polyline points="638,708 706,708" fill="none" stroke="#69766c" stroke-width="5"><title>sanctis_c8 – sanctis_c4: 15 s</title></polyline>
+<polyline points="706,708 978,708" fill="none" stroke="#69766c" stroke-width="5"><title>sanctis_c4 – sanctis_verga: 61 s</title></polyline>
+<polyline points="978,708 1194,708 1194,768" fill="none" stroke="#69766c" stroke-width="5"><title>sanctis_verga – C6: 62 s</title></polyline>
+<polyline points="42,1036 402,1036" fill="none" stroke="#69766c" stroke-width="5"><title>giordani_west – giordani_cuoco: 81 s</title></polyline>
+<polyline points="402,1036 638,1036" fill="none" stroke="#69766c" stroke-width="5"><title>giordani_cuoco – giordani_c8: 53 s</title></polyline>
+<polyline points="638,1036 1090,1036" fill="none" stroke="#69766c" stroke-width="5"><title>giordani_c8 – C9: 102 s</title></polyline>
+<polyline points="42,532 42,1036" fill="none" stroke="#69766c" stroke-width="5"><title>P – giordani_west: 114 s</title></polyline>
+<polyline points="282,532 282,660" fill="none" stroke="#69766c" stroke-width="5"><title>start_parish – parish_north: 29 s</title></polyline>
+<polyline points="282,660 282,728" fill="none" stroke="#69766c" stroke-width="5"><title>parish_north – parish_south: 15 s</title></polyline>
+<polyline points="282,728 282,928 202,928" fill="none" stroke="#69766c" stroke-width="5"><title>parish_south – C7: 63 s</title></polyline>
+<polyline points="402,72 402,348" fill="none" stroke="#69766c" stroke-width="5"><title>north_west – porta_west: 62 s</title></polyline>
+<polyline points="402,348 402,532" fill="none" stroke="#69766c" stroke-width="5"><title>porta_west – start_cuoco: 42 s</title></polyline>
+<polyline points="402,532 402,660" fill="none" stroke="#69766c" stroke-width="5"><title>start_cuoco – cuoco_parish: 29 s</title></polyline>
+<polyline points="402,660 402,708" fill="none" stroke="#69766c" stroke-width="5"><title>cuoco_parish – sanctis_west: 11 s</title></polyline>
+<polyline points="402,708 402,1036" fill="none" stroke="#69766c" stroke-width="5"><title>sanctis_west – giordani_cuoco: 74 s</title></polyline>
+<polyline points="706,72 706,348" fill="none" stroke="#69766c" stroke-width="5"><title>north_c4 – porta_c4: 62 s</title></polyline>
+<polyline points="706,348 706,488" fill="none" stroke="#69766c" stroke-width="5"><title>porta_c4 – C4: 32 s</title></polyline>
+<polyline points="706,488 706,708" fill="none" stroke="#69766c" stroke-width="5"><title>C4 – sanctis_c4: 50 s</title></polyline>
+<polyline points="1110,72 1110,200" fill="none" stroke="#69766c" stroke-width="5"><title>north_c3 – C3: 29 s</title></polyline>
+<polyline points="1110,200 1110,348" fill="none" stroke="#69766c" stroke-width="5"><title>C3 – porta_c3: 33 s</title></polyline>
+<polyline points="978,348 978,708" fill="none" stroke="#69766c" stroke-width="5"><title>porta_verga – sanctis_verga: 81 s</title></polyline>
+<polyline points="638,708 638,904" fill="none" stroke="#69766c" stroke-width="5"><title>sanctis_c8 – C8: 44 s</title></polyline>
+<polyline points="638,904 638,1036" fill="none" stroke="#69766c" stroke-width="5"><title>C8 – giordani_c8: 30 s</title></polyline>
+<polyline points="1274,48 1274,72" fill="none" stroke="#69766c" stroke-width="5"><title>east_tip – north_east: 5 s</title></polyline>
+<polyline points="1274,72 1274,348" fill="none" stroke="#69766c" stroke-width="5"><title>north_east – porta_east: 62 s</title></polyline>
+<polyline points="1274,348 1274,768" fill="none" stroke="#69766c" stroke-width="5"><title>porta_east – east_c6: 95 s</title></polyline>
+<polyline points="1194,768 1274,768" fill="none" stroke="#16659a" stroke-width="5"><title>C6 – east_c6: 18 s</title></polyline>
+<polyline points="1274,768 1274,1036 1090,1036" fill="none" stroke="#16659a" stroke-width="5"><title>east_c6 – C9: 102 s</title></polyline>
+<text class="time" x="508.0" y="64.0" text-anchor="middle" fill="#69766c">48</text>
+<text class="time" x="660.0" y="64.0" text-anchor="middle" fill="#69766c">21</text>
+<text class="time" x="754.0" y="64.0" text-anchor="middle" fill="#69766c">22</text>
+<text class="time" x="956.0" y="64.0" text-anchor="middle" fill="#69766c">69</text>
+<text class="time" x="1192.0" y="64.0" text-anchor="middle" fill="#69766c">37</text>
+<text class="time" x="554.0" y="340.0" text-anchor="middle" fill="#69766c">69</text>
+<text class="time" x="842.0" y="340.0" text-anchor="middle" fill="#69766c">61</text>
+<text class="time" x="1044.0" y="340.0" text-anchor="middle" fill="#69766c">30</text>
+<text class="time" x="1192.0" y="340.0" text-anchor="middle" fill="#69766c">37</text>
+<text class="time" x="162.0" y="524.0" text-anchor="middle" fill="#69766c">54</text>
+<text class="time" x="342.0" y="524.0" text-anchor="middle" fill="#69766c">27</text>
+<text class="time" x="342.0" y="652.0" text-anchor="middle" fill="#69766c">27</text>
+<text class="time" x="314.0" y="720.0" text-anchor="middle" fill="#69766c">19</text>
+<text class="time" x="374.0" y="700.0" text-anchor="middle" fill="#69766c">13</text>
+<text class="time" x="520.0" y="700.0" text-anchor="middle" fill="#69766c">53</text>
+<text class="time" x="672.0" y="700.0" text-anchor="middle" fill="#69766c">15</text>
+<text class="time" x="842.0" y="700.0" text-anchor="middle" fill="#69766c">61</text>
+<text class="time" x="1086.0" y="700.0" text-anchor="middle" fill="#69766c">62</text>
+<text class="time" x="222.0" y="1028.0" text-anchor="middle" fill="#69766c">81</text>
+<text class="time" x="520.0" y="1028.0" text-anchor="middle" fill="#69766c">53</text>
+<text class="time" x="864.0" y="1028.0" text-anchor="middle" fill="#69766c">102</text>
+<text class="time" x="50.0" y="789.0" text-anchor="start" fill="#69766c">114</text>
+<text class="time" x="290.0" y="601.0" text-anchor="start" fill="#69766c">29</text>
+<text class="time" x="290.0" y="699.0" text-anchor="start" fill="#69766c">15</text>
+<text class="time" x="290.0" y="833.0" text-anchor="start" fill="#69766c">63</text>
+<text class="time" x="410.0" y="215.0" text-anchor="start" fill="#69766c">62</text>
+<text class="time" x="410.0" y="445.0" text-anchor="start" fill="#69766c">42</text>
+<text class="time" x="410.0" y="601.0" text-anchor="start" fill="#69766c">29</text>
+<text class="time" x="410.0" y="689.0" text-anchor="start" fill="#69766c">11</text>
+<text class="time" x="410.0" y="877.0" text-anchor="start" fill="#69766c">74</text>
+<text class="time" x="714.0" y="215.0" text-anchor="start" fill="#69766c">62</text>
+<text class="time" x="714.0" y="423.0" text-anchor="start" fill="#69766c">32</text>
+<text class="time" x="714.0" y="603.0" text-anchor="start" fill="#69766c">50</text>
+<text class="time" x="1118.0" y="141.0" text-anchor="start" fill="#69766c">29</text>
+<text class="time" x="1118.0" y="279.0" text-anchor="start" fill="#69766c">33</text>
+<text class="time" x="986.0" y="533.0" text-anchor="start" fill="#69766c">81</text>
+<text class="time" x="646.0" y="811.0" text-anchor="start" fill="#69766c">44</text>
+<text class="time" x="646.0" y="975.0" text-anchor="start" fill="#69766c">30</text>
+<text class="time" x="1282.0" y="65.0" text-anchor="start" fill="#69766c">5</text>
+<text class="time" x="1282.0" y="215.0" text-anchor="start" fill="#69766c">62</text>
+<text class="time" x="1282.0" y="563.0" text-anchor="start" fill="#69766c">95</text>
+<text class="time" x="1234.0" y="760.0" text-anchor="middle" fill="#16659a">18</text>
+<text class="time" x="1282.0" y="907.0" text-anchor="start" fill="#16659a">102</text>
+<circle cx="42" cy="532" r="15" fill="#a04723"/><text class="site" x="42" y="537" text-anchor="middle">P</text>
+<circle cx="614" cy="72" r="15" fill="#285641"/><text class="site" x="614" y="77" text-anchor="middle">C1</text>
+<circle cx="802" cy="72" r="15" fill="#285641"/><text class="site" x="802" y="77" text-anchor="middle">C2</text>
+<circle cx="1110" cy="200" r="15" fill="#285641"/><text class="site" x="1110" y="205" text-anchor="middle">C3</text>
+<circle cx="706" cy="488" r="15" fill="#285641"/><text class="site" x="706" y="493" text-anchor="middle">C4</text>
+<circle cx="346" cy="708" r="15" fill="#285641"/><text class="site" x="346" y="713" text-anchor="middle">C5</text>
+<circle cx="1194" cy="768" r="15" fill="#285641"/><text class="site" x="1194" y="773" text-anchor="middle">C6</text>
+<circle cx="202" cy="928" r="15" fill="#285641"/><text class="site" x="202" y="933" text-anchor="middle">C7</text>
+<circle cx="638" cy="904" r="15" fill="#285641"/><text class="site" x="638" y="909" text-anchor="middle">C8</text>
+<circle cx="1090" cy="1036" r="15" fill="#285641"/><text class="site" x="1090" y="1041" text-anchor="middle">C9</text>
+<circle cx="402" cy="72" r="4" fill="#38423c"><title>north_west</title></circle>
+<circle cx="706" cy="72" r="4" fill="#38423c"><title>north_c4</title></circle>
+<circle cx="1110" cy="72" r="4" fill="#38423c"><title>north_c3</title></circle>
+<circle cx="1274" cy="72" r="4" fill="#38423c"><title>north_east</title></circle>
+<circle cx="1274" cy="48" r="4" fill="#38423c"><title>east_tip</title></circle>
+<circle cx="402" cy="348" r="4" fill="#38423c"><title>porta_west</title></circle>
+<circle cx="706" cy="348" r="4" fill="#38423c"><title>porta_c4</title></circle>
+<circle cx="978" cy="348" r="4" fill="#38423c"><title>porta_verga</title></circle>
+<circle cx="1110" cy="348" r="4" fill="#38423c"><title>porta_c3</title></circle>
+<circle cx="1274" cy="348" r="4" fill="#38423c"><title>porta_east</title></circle>
+<circle cx="282" cy="532" r="4" fill="#38423c"><title>start_parish</title></circle>
+<circle cx="402" cy="532" r="4" fill="#38423c"><title>start_cuoco</title></circle>
+<circle cx="282" cy="660" r="4" fill="#38423c"><title>parish_north</title></circle>
+<circle cx="402" cy="660" r="4" fill="#38423c"><title>cuoco_parish</title></circle>
+<circle cx="282" cy="728" r="4" fill="#38423c"><title>parish_south</title></circle>
+<circle cx="402" cy="708" r="4" fill="#38423c"><title>sanctis_west</title></circle>
+<circle cx="638" cy="708" r="4" fill="#38423c"><title>sanctis_c8</title></circle>
+<circle cx="706" cy="708" r="4" fill="#38423c"><title>sanctis_c4</title></circle>
+<circle cx="978" cy="708" r="4" fill="#38423c"><title>sanctis_verga</title></circle>
+<circle cx="1274" cy="768" r="4" fill="#38423c"><title>east_c6</title></circle>
+<circle cx="42" cy="1036" r="4" fill="#38423c"><title>giordani_west</title></circle>
+<circle cx="402" cy="1036" r="4" fill="#38423c"><title>giordani_cuoco</title></circle>
+<circle cx="638" cy="1036" r="4" fill="#38423c"><title>giordani_c8</title></circle>
+<text x="42" y="28" font-size="21" font-weight="bold">I Passi · Secondi stimati per tratto</text>
+<text x="42" y="1070" font-size="18">In blu il percorso cronometrato C6–C9 (2 min). I tempi dei singoli archi sono stime nei due sensi.</text>
+</svg>
