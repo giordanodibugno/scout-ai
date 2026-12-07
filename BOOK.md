@@ -2455,8 +2455,13 @@ Nella figura 1 le lettere indicano le attività, mentre C1–C9 identificano
 i siti che possono ospitarle. Per esempio, G è la prova collocata in C9.
 Nella tabella 2 si leggono due unità diverse. Il passaggio da 1,625 a
 2,875 per MCTS riguarda il numero medio di pattuglie che finiscono per
-partita. I valori 6, 1 e 1 contano invece coppie di partite con lo stesso
-seme, classificate in base al cambiamento nel numero di arrivi.
+partita. A destra le percentuali descrivono invece quante coppie, sul totale
+della stessa strategia, hanno più arrivi con F a C8, altrettanti o meno.
+Per MCTS il 75% significa che in sei coppie su otto è arrivata almeno una
+pattuglia in più dopo lo spostamento. Le altre due coppie danno un pareggio
+e un peggioramento, ciascuno pari al 12,5%. Abbiamo ricalcolato le quote
+dai registri a 55 minuti: per Casuale migliorano 15 coppie su 128 (11,7%),
+mentre per Base più vicina il 100% si riferisce all'unica coppia deterministica.
 
 Abbiamo reso esplicite queste convenzioni alla prima lettura e introdotto
 il confronto a tre basi prima di citarne i risultati nella conclusione.

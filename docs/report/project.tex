@@ -76,17 +76,17 @@ Across the 5,040 visiting orders, the shortest walk in the initial layout took 3
 
 \begin{table}[ht]
 \centering
-\caption{Patrols finishing F by minute 55. The left columns give means per game. Each pair compares C8 with C7. A pair is Better if more patrols finished with F at C8, Tied if the count stayed the same, and Worse if fewer finished. Nearest has one deterministic pair.}
+\caption{Patrols finishing F by minute 55. Each pair compares one game with F at C7 and one with F at C8 under the same policy and, for Random and MCTS, the same seed. Percentages are shares of the pairs in each row. Better means more patrols finished at C8, Tied means the same number finished, and Worse means fewer finished. Nearest is deterministic.}
 \label{tab:arrivals}
-\begin{tabular}{lrr rrr}
+\begin{tabular}{lr rr rrr}
 \toprule
-& \multicolumn{2}{c}{Mean finishers out of four} & \multicolumn{3}{c}{Paired games}\\
-\cmidrule(lr){2-3}\cmidrule(lr){4-6}
-Policy & C7 & C8 & Better & Tied & Worse\\
+& & \multicolumn{2}{c}{Mean finishers out of four} & \multicolumn{3}{c}{Share of paired games}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-7}
+Policy & Pairs & C7 & C8 & Better & Tied & Worse\\
 \midrule
-Nearest & 2 & 4 & 1 & 0 & 0\\
-Random & 0.070 & 0.195 & 15 & 113 & 0\\
-MCTS & 1.625 & 2.875 & 6 & 1 & 1\\
+Nearest & 1 & 2 & 4 & 100\% & 0\% & 0\%\\
+Random & 128 & 0.070 & 0.195 & 11.7\% & 88.3\% & 0\%\\
+MCTS & 8 & 1.625 & 2.875 & 75\% & 12.5\% & 12.5\%\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -94,7 +94,7 @@ MCTS & 1.625 & 2.875 & 6 & 1 & 1\\
 \paragraph{Does a shorter walk translate into timely arrivals?}
 With Nearest all four patrols chose the same sequence in both layouts: C, D, B, H, A, E, G, F. Walking from G at C9 to F took nine minutes with F at C7 and three with F at C8. Each patrol saved six minutes and kept exactly the same queueing time. With the longer deadline the original finish times were 50, 53, 56 and 59. The new finish times were 44, 47, 50 and 53. This accounts for the increase from two to four completions at minute 55 (Table~\ref{tab:arrivals}).
 
-Across the eight matched MCTS games, six improved after the move, one tied and one worsened. The mean gain was 1.25 finishers per game. In seed 102, however, three patrols finished before the move and only two afterwards. Replanning can change visiting orders as well as the queues that patrols create for one another. Random gained 0.125 finishers on average, with zero finishers in 105 of 128 games even after relocation.
+For MCTS, the 75\% in the Better column means that moving F allowed at least one more patrol to finish in six of the eight pairs. The mean gain was 1.25 finishers per game. In seed 102, however, three patrols finished before the move and only two afterwards. Replanning can change visiting orders as well as the queues that patrols create for one another. Random gained 0.125 finishers on average, with zero finishers in 105 of 128 games even after relocation.
 
 \clearpage
 \section{Conclusion}
