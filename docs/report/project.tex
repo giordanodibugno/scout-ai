@@ -5,7 +5,7 @@
 \usepackage{booktabs,graphicx}
 \renewcommand{\ttdefault}{lmtt}
 \usepackage[hidelinks]{hyperref}
-\title{Designing a Scout Game in I Passi:\\Patrol Decisions and Finish Station Placement}
+\title{Scout AI: Exploring Patrol Decision-Making\\and Station Placement through Simulation}
 \author{Giordano Di Bugno, Student ID 674676\\University of Pisa\\\texttt{g.dibugno2@studenti.unipi.it}}
 \newcommand{\coderepository}{\url{https://github.com/giordanodibugno/scout-ai}.}
 \begin{document}
@@ -20,13 +20,13 @@ When planning the afternoon, I have two questions. \emph{Given a time limit, how
 
 \begin{figure}[h]
 \centering
-\begin{minipage}[c]{0.50\linewidth}
-\includegraphics[width=\linewidth]{../maps/i-passi-finish-en.png}
+\begin{minipage}[c]{0.61\linewidth}
+\includegraphics[width=\linewidth]{i-passi-game-map.pdf}
 \end{minipage}\hfill
-\begin{minipage}[c]{0.46\linewidth}
+\begin{minipage}[c]{0.36\linewidth}
 I mapped I Passi, a neighbourhood in Pisa where my group meets. Four patrols leave the common start (P) together. Each team earns a stamp at each of seven stations (A, B, C, D, E, G and H), in any order. All seven stamps are required to enter the final activity, F. This gives $7!=5{,}040$ possible visiting orders per patrol. Station B takes three minutes and the other seven stations, including F, take two each. Completing the mission therefore requires 17 minutes doing activities per patrol, plus walking and waiting.
 \end{minipage}
-\caption{The game in I Passi, Pisa. The walking network consists of 33 points connected by 43 two-way paths. C1--C9 mark the possible station sites. The map highlights the original finish at C7, the new finish at C8 and stamp station G at C9.}
+\caption{The game in I Passi, Pisa. The walking network consists of 33 points connected by 43 two-way paths. C1--C9 mark candidate sites; letters in parentheses identify the stamp stations. G stays at C9. Moving F from C7 to C8 leaves C7 empty.}
 \label{fig:map}
 \end{figure}
 
@@ -81,6 +81,7 @@ Figure~\ref{fig:relocation} compares all eight moves with walking times calculat
 \label{fig:relocation}
 \end{figure}
 
+\clearpage
 \begin{table}[ht]
 \centering
 \caption{Patrols finishing F by minute 55. Each pair compares one game with F at C7 and one with F at C8 under the same policy and, for Random and MCTS, the same seed. Percentages are shares of the pairs in each row. Better means more patrols finished at C8, Tied means the same number finished, and Worse means fewer finished. Nearest is deterministic.}
@@ -98,11 +99,19 @@ MCTS & 8 & 1.625 & 2.875 & 75\% & 12.5\% & 12.5\%\\
 \end{tabular}
 \end{table}
 
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{relocation-outcomes.pdf}
+\caption{Effect of moving F from C7 to C8. Panel A counts patrols finishing by the 55-minute deadline. Panel B gives the mean minute of the last finish in separate games with a 100-minute deadline. At each deadline, the layouts were compared in one pair of games for Nearest, 128 for Random and eight for MCTS.}
+\label{fig:outcomes}
+\end{figure}
+
 \paragraph{Does a shorter walk translate into timely arrivals?}
-With Nearest all four patrols chose the same sequence in both layouts: C, D, B, H, A, E, G, F. Walking from G at C9 to F took nine minutes with F at C7 and three with F at C8. Each patrol saved six minutes and kept exactly the same queueing time. With the longer deadline the original finish times were 50, 53, 56 and 59. The new finish times were 44, 47, 50 and 53. This accounts for the increase from two to four completions at minute 55 (Table~\ref{tab:arrivals}).
+With Nearest all four patrols chose the same sequence in both layouts: C, D, B, H, A, E, G, F. Walking from G at C9 to F took nine minutes with F at C7 and three with F at C8. Each patrol saved six minutes and kept exactly the same queueing time. With the longer deadline the original finish times were 50, 53, 56 and 59. The new finish times were 44, 47, 50 and 53. This accounts for the increase from two to four completions at minute 55 (Table~\ref{tab:arrivals} and Figure~\ref{fig:outcomes}).
 
 For MCTS, the 75\% in the Better column means that moving F allowed at least one more patrol to finish in six of the eight pairs. The mean gain was 1.25 finishers per game. In seed 102, however, three patrols finished before the move and only two afterwards. Replanning can change visiting orders as well as the queues that patrols create for one another. Random gained 0.125 finishers on average, with zero finishers in 105 of 128 games even after relocation.
 
+\clearpage
 \section{Conclusion}
 
 Before setting up a Scout game, I can now test a proposed layout, its entry rules and its deadline together. For a fixed time allowance, Scout AI counts how many patrols complete the mission. When every patrol finishes, it also measures how long the whole group needs. The replay makes those figures useful for planning: I can follow the last team and see which walk or queue held it up. In I Passi I could account for two additional finishers by tracing a six-minute saving on the final leg.
@@ -111,13 +120,14 @@ I learned to assess the station layout and the patrols' choices together. In I P
 
 I also tested how to place three stations on nine sites in a separate game on the I Passi map. Scoring all 504 layouts gave me the best attainable result, ranked first by how many patrols finished and then by finish times and queueing. I compared drawing layouts at random with simulated annealing, which moves one station at a time and sometimes accepts a worse layout. Such moves become less likely as the search proceeds. Within the first 19 distinct layouts evaluated, annealing reached an optimum in 12 of 48 searches and random sampling in four. With a ceiling of 50, the counts were 18 and 20 (Appendix A). The choice of search method depends in part on how many games I can afford to simulate.
 
+\section{Limitations and Future Work}
 The largest uncertainty is how closely the model represents my Scout group. I timed one walk in I Passi, used fixed activity durations and simulated the patrols' decisions. The eight MCTS seeds in the main study describe variation within that model. Since all patrols started together, the study also leaves open how much an alternative starting point might favour one team. I would use the simulator to shortlist layouts for a field trial, then record actual route choices, queue lengths and finish times to see which estimates hold up. Whether the activity is enjoyable and serves its educational purpose still calls for the Scouts' feedback and the leaders' judgement.
 
 \paragraph{Code and data.} \coderepository\ The script for the eight-station experiment is \texttt{experiments/passi\_free\_order.py}. It writes the layouts, individual patrol orders and paired summaries to \texttt{results/passi\_free\_order/}.
 
 \begingroup
 \small
-\begin{thebibliography}{6}
+\begin{thebibliography}{4}
 \setlength{\itemsep}{2pt}
 \bibitem[Coulom(2007)]{coulom}
 R.~Coulom. \href{https://doi.org/10.1007/978-3-540-75538-8_7}{Efficient selectivity and backup operators in Monte-Carlo tree search}. In \emph{Computers and Games}, LNCS 4630, 72--83, 2007.
@@ -127,14 +137,8 @@ R.~Coulom. \href{https://doi.org/10.1007/978-3-540-75538-8_7}{Efficient selectiv
 \bibitem[Hart et~al.(1968)]{hart}
 P.~E. Hart, N.~J. Nilsson and B.~Raphael. \href{https://doi.org/10.1109/TSSC.1968.300136}{A formal basis for the heuristic determination of minimum cost paths}. \emph{IEEE Transactions on Systems Science and Cybernetics}, 4(2), 100--107, 1968.
 
-\bibitem[Kirkpatrick et~al.(1983)]{kirkpatrick}
-S.~Kirkpatrick, C.~D. Gelatt, Jr., and M.~P. Vecchi. \href{https://doi.org/10.1126/science.220.4598.671}{Optimization by simulated annealing}. \emph{Science}, 220(4598), 671--680, 1983.
-
 \bibitem[Kocsis and Szepesv\'ari(2006)]{kocsis}
 L.~Kocsis and Cs.~Szepesv\'ari. \href{https://doi.org/10.1007/11871842_29}{Bandit based Monte-Carlo planning}. In \emph{Machine Learning: ECML 2006}, LNCS 4212, 282--293, 2006.
-
-\bibitem[Luke(2013)]{luke}
-S.~Luke. \href{https://people.cs.gmu.edu/~sean/book/metaheuristics/}{\emph{Essentials of Metaheuristics}}. Second edition, Lulu, 2013.
 
 \bibitem[Rosenkrantz et~al.(1977)]{rosenkrantz}
 D.~J. Rosenkrantz, R.~E. Stearns and P.~M. Lewis II. \href{https://doi.org/10.1137/0206041}{An analysis of several heuristics for the traveling salesman problem}. \emph{SIAM Journal on Computing}, 6(3), 563--581, 1977.
@@ -169,5 +173,5 @@ For every finishing patrol, service records were checked for seven distinct stam
 In a small test map called the corridor, one patrol must visit A and B in either order and then complete F. Its start is one walking minute from A and four from B. A and B are five minutes apart, and the three activities take seven minutes in total. With the finish next to A, visiting A first would take $1+5+6+7=19$ minutes. Visiting B first takes $4+5+1+7=17$, exactly the deadline. Nearest timed out, whereas MCTS finished at 17 in all 48 seeds. Moving the finish next to B made the nearest-first order optimal at 14 minutes. This small control illustrates how the last leg can change the best first decision.
 
 \paragraph{Budgeted searches for station locations.}
-An earlier, separate three-station experiment benchmarked search methods against all $9\times8\times7=504$ assignments on the same road graph. A greedy patrol policy chose by travel plus service duration. I ranked layouts first by the number of finishers, then by the sum of finish times (counting a timeout as one minute past the deadline), then by total time in queues. Hill climbing tries moving one station to an empty site and takes the best single move that improves the score. Random search samples distinct layouts uniformly \citep{luke}. Simulated annealing samples single-station moves and reduces the chance of accepting a given loss after each proposal \citep{kirkpatrick}. At the 20-minute deadline and a matched budget of 19 distinct layouts, hill climbing found a global optimum from one of four starts. Random sampling found one in 4 of 48 searches and simulated annealing in 12 of 48. With a ceiling of 50 evaluations, the latter two counts became 20 and 18. Each randomised method ran with the same twelve seeds from each of four starting layouts, giving 48 searches per method. Under the ceiling, the methods could evaluate different numbers of layouts. These are descriptive success counts. The selected eight-station relocation in the main study was evaluated exhaustively.
+An earlier, separate three-station experiment benchmarked search methods against all $9\times8\times7=504$ assignments on the same road graph. A greedy patrol policy chose by travel plus service duration. I ranked layouts first by the number of finishers, then by the sum of finish times (counting a timeout as one minute past the deadline), then by total time in queues. Hill climbing tries moving one station to an empty site and takes the best single move that improves the score. Random search samples distinct layouts uniformly. Simulated annealing samples single-station moves and reduces the chance of accepting a given loss after each proposal. At the 20-minute deadline and a matched budget of 19 distinct layouts, hill climbing found a global optimum from one of four starts. Random sampling found one in 4 of 48 searches and simulated annealing in 12 of 48. With a ceiling of 50 evaluations, the latter two counts became 20 and 18. Each randomised method ran with the same twelve seeds from each of four starting layouts, giving 48 searches per method. Under the ceiling, the methods could evaluate different numbers of layouts. These are descriptive success counts. The selected eight-station relocation in the main study was evaluated exhaustively.
 \end{document}

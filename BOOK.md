@@ -2475,3 +2475,21 @@ Abbiamo reso esplicite queste convenzioni alla prima lettura e introdotto
 il confronto a tre basi prima di citarne i risultati nella conclusione.
 Il PDF ricompilato ha quattro pagine principali e una di appendice. Nel
 controllo delle cinque pagine il corridoio compare soltanto nell'appendice.
+
+La bibliografia finale comprende le quattro fonti citate nel corpo del
+report per A*, base più vicina, MCTS e UCT. I riferimenti a Luke e
+Kirkpatrick comparivano solo nel confronto supplementare in appendice
+e sono stati rimossi dalla versione per la consegna.
+
+## 72. I due effetti dello spostamento della finale
+
+La figura 3 accosta due misure che rispondono a domande diverse. Per
+Nearest, con 55 minuti disponibili gli arrivi passano da due a quattro.
+Nelle partite con scadenza 100, il tempo effettivo dell'ultima pattuglia
+scende da 59 a 53 minuti. Per ogni strategia abbiamo verificato i valori
+delle barre sui registri individuali, sugli aggregati e sulle tabelle 1 e 2.
+La figura 1 conserva i percorsi della mappa originale e indica anche quale
+prova occupa ciascun sito. Il confronto delle due configurazioni conferma
+che cambia soltanto F, da C7 a C8. Il report rivisto dedica una sezione
+autonoma ai limiti e alle verifiche sul campo. Sono state controllate tutte
+le cinque pagine principali e la pagina di appendice.
