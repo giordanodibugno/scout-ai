@@ -2448,3 +2448,17 @@ principale lascia aperta anche la questione dell'equità fra partenze diverse.
 Il valore educativo del gioco richiede il riscontro dei ragazzi e dei capi.
 Abbiamo ricontrollato gli esempi nei registri e la conclusione a pagina 4
 del PDF ricompilato.
+
+## 71. Come leggere i confronti del report
+
+Nella figura 1 le lettere indicano le attività, mentre C1–C9 identificano
+i siti che possono ospitarle. Per esempio, G è la prova collocata in C9.
+Nella tabella 2 si leggono due unità diverse. Il passaggio da 1,625 a
+2,875 per MCTS riguarda il numero medio di pattuglie che finiscono per
+partita. I valori 6, 1 e 1 contano invece coppie di partite con lo stesso
+seme, classificate in base al cambiamento nel numero di arrivi.
+
+Abbiamo reso esplicite queste convenzioni alla prima lettura e introdotto
+il confronto a tre basi prima di citarne i risultati nella conclusione.
+Il PDF ricompilato ha quattro pagine principali e una di appendice. Nel
+controllo delle cinque pagine il corridoio compare soltanto nell'appendice.
