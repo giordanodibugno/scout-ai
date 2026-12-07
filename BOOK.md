@@ -2439,8 +2439,10 @@ il cammino minimo. Anche per la ricerca delle posizioni conta il contesto:
 sulle 504 disposizioni dello studio a tre basi conosciamo l'ottimo e
 possiamo misurare quanto spesso ogni metodo lo raggiunge a budget diversi.
 
-La conclusione del report riunisce questi risultati e identifica la verifica
-che manca. Una partita reale permetterebbe di confrontare percorsi scelti,
+Il calcolo a mano del corridoio compare solo nell'appendice del report
+(pagina 5 del PDF verificato). Nella conclusione l'esempio dei Passi basta
+a spiegare perché conviene valutare insieme disposizione e strategie.
+Una partita reale permetterebbe di confrontare percorsi scelti,
 code e tempi finali con quelli simulati. La partenza comune nello studio
 principale lascia aperta anche la questione dell'equità fra partenze diverse.
 Il valore educativo del gioco richiede il riscontro dei ragazzi e dei capi.
