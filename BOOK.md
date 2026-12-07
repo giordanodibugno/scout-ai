@@ -2414,3 +2414,16 @@ necessaria anche perché MCTS sceglie tenendo conto della scadenza.
 Abbiamo confrontato le definizioni con le regole del simulatore e verificato
 il PDF ricompilato: quattro pagine di testo e bibliografia più una di
 appendice. Le due tabelle dei risultati si leggono insieme a pagina 3.
+
+Nel report abbiamo esplicitato la regola di ingresso in F. Ogni pattuglia
+deve completare le sette prove nell'ordine che preferisce. Il settimo timbro
+le permette di entrare in F; il tempo finale si registra quando completa
+anche quest'ultima attività. Abbiamo verificato la regola nella configurazione
+dello studio e controllato il testo a pagina 2 del PDF ricompilato.
+
+La scelta organizzativa illustrata nella stessa pagina è quale base
+trasferire in C8 prima della partita. Il registro delle otto alternative
+mostra perché conta anche la mediana: D e F danno entrambe un minimo di
+27 minuti di cammino, ma sull'insieme degli ordini la mediana è 52 spostando
+D e 47 spostando F. Solo dopo questa scelta si simulano le code e si
+confrontano le strategie delle pattuglie.
