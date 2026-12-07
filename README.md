@@ -23,7 +23,7 @@ Avvia il simulatore dalla cartella del progetto e apri nel browser
 uv run --locked python -m scout_ai.passi_ui
 ```
 
-La configurazione del poster parte con A, B e F. Con **Aggiungi base** puoi
+La configurazione iniziale dell'editor parte con A, B e F. Con **Aggiungi base** puoi
 arrivare a otto prove sui nove siti. Scegli la base, poi clicca sul sito.
 Un clic su un sito già occupato scambia le due basi. Le basi aggiunte
 durano due minuti e servono una pattuglia alla volta.
@@ -39,11 +39,17 @@ la mappa. La configurazione interattiva vale per la pagina corrente.
 
 L'interfaccia offre **Base più vicina**, **Casuale** e **MCTS**.
 Base più vicina sceglie fra le basi accessibili quella raggiungibile
-nel minor tempo di cammino sulla mappa. Il quaderno del poster documenta
+nel minor tempo di cammino sulla mappa. Il primo studio a tre basi documenta
 anche le due politiche sperimentali greedy (viaggio + prova) e coda visibile.
 
 Imposta il **Tempo massimo** in minuti interi
-positivi (20 per riprodurre il poster), seleziona le strategie del confronto
+positivi. Il gioco a tre basi del primo studio usa 20 minuti. Il report e il
+poster usano invece sette timbri più F, con scadenza 55 per contare gli arrivi
+e 100 per misurare i percorsi completi. Le due configurazioni descrivono
+siti, inventario e requisiti esatti per la demo.
+[Finale in C7](results/passi_free_order/initial_editor.json) · [Finale in C8](results/passi_free_order/moved_editor.json)
+
+Seleziona le strategie del confronto
 e scegli la strategia in **Segui in diretta**. Il seme si trova in
 **Parametri di ricerca**. Premi **Esegui il confronto** per vedere
 P1–P4 muoversi sulla mappa durante la simulazione. Ogni turno dura circa
@@ -56,7 +62,7 @@ Puoi specificare un'altra porta con `--port`.
 In un terminale in primo piano, Ctrl+C chiude il servizio.
 
 Il [quaderno dei risultati ai Passi](BOOK_RISULTATI_PASSI.md) contiene
-le tabelle per il poster, la figura, il protocollo e i registri completi.
+le tabelle, la figura, il protocollo e i registri del primo studio a tre basi.
 Lo [studio comparativo](STUDIO_SPERIMENTALE.md) raccoglie le prove successive
 sulle strategie, sulla casualità e sulla scelta delle posizioni. Per ripeterlo
 e confrontare i risultati con l'archivio originale:
@@ -381,7 +387,7 @@ verificano campionamento e budget della ricerca casuale. Quattro verificano
 costo, traiettoria, raffreddamento, riuso delle partite e limiti del simulated
 annealing. Quattro test coprono il dominio dei Passi, i due raccordi,
 i tempi dei cammini minimi e la prima partita. Un quinto verifica nel
-simulatore il tempo da C6 a C9. In totale sono 186 test.
+simulatore il tempo da C6 a C9. La suite completa comprende 195 test.
 
 Negli scenari a ingresso esplicito una pattuglia in coda può passare a `step`
 un'azione come `LeaveQueue("A", Move("N3"))`. Per sperimentare la scelta in
@@ -410,5 +416,5 @@ uv run --locked python -m unittest discover -s tests -p test_heuristics.py -v
 
 ## Versionamento
 
-Il repository Git e locale. Non e ancora collegato a GitHub.
-L'identita autore deve essere configurata prima del primo commit.
+Il codice, il report e i registri degli esperimenti sono disponibili nel
+[repository pubblico Scout AI](https://github.com/giordanodibugno/scout-ai).

@@ -2363,3 +2363,34 @@ presentazione riportiamo il confronto diretto fra partite con lo stesso
 seme. A 55 minuti MCTS migliora in sei casi su otto, pareggia in uno e
 peggiora in uno. In appendice il replay con una sola pattuglia permette
 di verificare il tempo di arrivo sommando al cammino i 17 minuti di prove.
+
+## 68. Verifica prima della consegna
+
+Il 7 dicembre abbiamo rieseguito lo studio dei sette timbri ai Passi. Con
+gli stessi semi, i sei file della replica coincidono byte per byte con quelli
+archiviati. Le 548 partite contengono 2.192 resoconti individuali. Per ogni
+pattuglia abbiamo ricontato i minuti di cammino, coda, prova e attesa fino al
+completamento o alla scadenza. Ricalcolando le distanze direttamente dagli
+archi abbiamo ritrovato gli istogrammi dei 5.040 ordini per tutte le nove
+disposizioni e i minuti di cammino di ogni pattuglia arrivata. Sono passati
+i 195 test e i verificatori degli studi precedenti sui Passi e sul campus.
+
+Nell'interfaccia, il motore che elabora le due configurazioni del report dà
+due e quattro arrivi a 55 minuti con la base più vicina. Sono gli stessi
+valori della tabella 2. Nel README ora si distingue il gioco iniziale
+dell'editor, con tre basi, dal gioco a otto basi del report e del poster.
+
+Nel report abbiamo esplicitato due scelte che contano per interpretare
+i numeri. Il tratto C6–C9 è l'unico cronometrato. Sugli altri archi si
+arrotonda per eccesso al minuto, anche quando due incroci sono molto vicini.
+Inoltre ogni decisione MCTS riusa il seme della partita e assume note le
+durate delle prove e le mete già impegnate. Il confronto appaia quindi le
+partite intere. La scelta di F resta geometrica: 4.320 ordini si accorciano,
+720 conservano il costo. Se una pattuglia cambia ordine, le code e il suo
+esito possono cambiare. Lo mostra il seme 102, con tre arrivi prima e due dopo.
+
+Il PDF finale ha tre pagine di testo e bibliografia e una di appendice.
+La tabella degli arrivi, le conclusioni e il confronto tra budget di ricerca
+sono nel corpo principale. Prima di usare i minuti simulati per fissare un
+orario reale, la verifica sul campo più informativa sarebbe cronometrare i
+due percorsi alternativi da G alla finale e la prova B.
