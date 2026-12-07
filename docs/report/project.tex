@@ -12,7 +12,11 @@
 \maketitle
 
 \section{Problem description}
-I plan Scout games for 12- to 16-year-olds in I Passi, Pisa. Before setting up eight stations, I would like to know whether the last patrol can finish the game in 55 minutes. I built Scout AI to compare three ways a patrol might choose its next station. I then move one station and repeat the comparison, recording how much time the patrols spend walking and queueing and how many finish on time.
+When I organise a game for the 12- to 16-year-olds in my Scout group, I set up \emph{stations} around the neighbourhood. Each is a place where a team stops to do a short activity. The Scouts play in \emph{patrols}, small teams that travel together, tackle each activity as a group and choose their own next destination. As the leader, I choose the station locations and set the rules for finishing the game.
+
+A station can award an item that a patrol will need later. For example, a patrol might earn a clue at one station and have to show it to enter another. The patrol keeps the clue unless the rules say to hand it in. If a team reaches a station with the required items while another patrol is doing the activity, the newcomers can join the queue. Two teams following the same route can therefore finish several minutes apart.
+
+When planning the afternoon, I have two questions. \emph{Given a time limit, how many patrols will finish by then?} Conversely, \emph{how much time should I allow for all the patrols to finish?} For the second question I measure the elapsed time until the last team completes the final activity. I built Scout AI to explore how both answers change with the patrols' choice of destination and with my choice of station locations.
 
 \begin{figure}[h]
 \centering
@@ -20,31 +24,35 @@ I plan Scout games for 12- to 16-year-olds in I Passi, Pisa. Before setting up e
 \includegraphics[width=\linewidth]{../maps/i-passi-finish-en.png}
 \end{minipage}\hfill
 \begin{minipage}[c]{0.46\linewidth}
-Four patrols start together at P. Each collects a distinct stamp at each of seven stations, in any order, then presents all seven at F. This gives $7!=5{,}040$ possible visiting orders per patrol. Station B takes three minutes and the other seven stations, including F, take two each. Completing the mission therefore requires 17 minutes of service per patrol, plus walking and waiting.
+In the I Passi game, four patrols set out together from P. Each team earns one stamp at each of seven stations, in any order. All seven stamps are required to enter the final activity, F. This gives $7!=5{,}040$ possible visiting orders per patrol. Station B takes three minutes and the other seven stations, including F, take two each. Completing the mission therefore requires 17 minutes of service per patrol, plus walking and waiting.
 \end{minipage}
-\caption{The I Passi pedestrian network in Pisa: 33 nodes, 43 bidirectional connections and nine candidate sites. The initial finish occupies C7 and the spare site is C8. C1--C9 are sites on the map.}
+\caption{The game in I Passi, Pisa. The walking network consists of 33 points connected by 43 two-way paths. C1--C9 mark the sites available to the leader. In the initial layout, F occupies C7 and C8 is free.}
 \label{fig:map}
 \end{figure}
 
-\paragraph{Game dynamics.}
-The Python simulator advances in one-minute steps. Each station serves one patrol at a time, in arrival order, with patrol ID breaking simultaneous ties. A patrol can cross a station site en route to another destination. Service begins after explicit entry. Completing a stamp station adds its stamp to the patrol's inventory. Completion at the deadline counts. The engine records moves, visits and queues; a separate evaluation module reconstructs the duration of each activity from the event history. The local interface lets a leader edit sites, requirements, rewards and the deadline, then replay each patrol's route.
+\clearpage
+\paragraph{Simulating a game.}
+The simulator advances in one-minute steps. Walking past a station leaves the patrol free to continue. Choosing to enter puts it in line for the activity. In this experiment each station admits one team at a time, in arrival order, with patrol ID breaking simultaneous ties. A team finishes when it completes the activity at F, including if it does so exactly at the deadline. Play stops when everyone has finished or time runs out. In a game that times out with teams still playing, the time the whole group would need remains unknown.
+
+The leader can change the locations, item requirements, rewards and deadline in the local interface. The simulator records each move, wait and completed activity so that the leader can replay a game and see where a patrol spent its time.
 
 \paragraph{Routing and destination choice.}
-After a patrol picks a site, A* finds a shortest walking route \citep{hart}. It uses Manhattan distance converted to whole minutes when this bounds travel time on every edge, and zero otherwise. The only walk timed on site was C6 to C9 via the corner: two minutes, split into two one-minute edges. Elsewhere I used the rectilinear length on the schematic map at 60 metres per minute, rounding each edge up. This matters on short streets: P to C5 takes four simulated minutes across four edges.
+After a patrol picks a site, A* finds a shortest walking route \citep{hart}. It estimates the remaining walk from the horizontal and vertical separation on the map (Manhattan distance), converted to minutes. It uses this estimate only when it gives a lower bound on travel time along every edge, and uses zero otherwise. The only walk timed on site was C6 to C9 via the corner: two minutes, split into two one-minute edges. Elsewhere I used the rectilinear length on the schematic map at 60 metres per minute, rounding each edge up. This matters on short streets: P to C5 takes four simulated minutes across four edges.
 
 \section{Experimental setup}
 \paragraph{Patrol policies.}
-\emph{Nearest} adapts the nearest-neighbour tour heuristic \citep{rosenkrantz} to eligible stations, using walking time and breaking ties by station ID. \emph{Random} draws uniformly from eligible stations. Under the third policy, each patrol runs \emph{Monte Carlo tree search} (MCTS) \citep{coulom} with 100 iterations per destination decision. The UCT tree policy \citep{kocsis} balances mean reward against exploration with coefficient $\sqrt{2}$. The search has access to service times and current commitments. In a rollout, the patrol making the decision samples eligible destinations. It models the others as keeping their destinations, then choosing by walking time plus service duration. From decision time $t$ with deadline $D$, finishing at $T\leq D$ earns $1-(T-t)/(D-t+1)$. A timeout earns zero. The most visited root action is played. Thus planning rewards the focal patrol's timely finish, while the designer evaluates the whole group.
+\emph{Nearest} adapts the nearest-neighbour tour heuristic \citep{rosenkrantz} to this game. A station is eligible when the patrol has met its requirements and has yet to complete it. Nearest chooses the eligible station with the shortest walking time, breaking ties by station ID. \emph{Random} draws uniformly from eligible stations. Under the third policy, each patrol runs \emph{Monte Carlo tree search} (MCTS) \citep{coulom} with 100 iterations per destination decision. Upper Confidence Bounds applied to Trees (UCT) \citep{kocsis} balances mean reward against exploration with coefficient $\sqrt{2}$. The search has access to service times and current commitments. In a rollout (a simulated continuation of the game), the patrol making the decision samples eligible destinations. It models the others as keeping their destinations, then choosing by walking time plus service duration. From decision time $t$ with deadline $D$, finishing at $T\leq D$ earns $1-(T-t)/(D-t+1)$. A timeout earns zero. The patrol heads for the destination tried most often at the root of the search tree. Thus planning rewards the focal patrol's timely finish, while the designer evaluates the whole group.
 
 \paragraph{Selecting a move before evaluating policies.}
 I kept the starting layout from an earlier fixed-order game and removed the ordering constraint among the seven stamp stations. The sites for A, B, C, D, E, G, H and F were C3, C1, C5, C4, C6, C9, C2 and C7. Each of the eight stations could move to the sole empty site C8. For each of these eight alternatives and the starting layout, I summed shortest-path times from P through every stamp order to F. I ranked the alternatives by shortest attainable walk, then by median walk across the 5,040 orders, then by station ID. No patrol-policy outcomes entered this selection. The minimum measures what a single patrol could achieve without a queue. The median distinguishes layouts that offer equally good best cases.
 
 \paragraph{Comparisons.}
-The primary outcome was the number of patrols finishing by minute 55 (out of four). I reran the games with a 100-minute deadline to observe complete journeys, since MCTS's reward depends on the deadline. For each layout and deadline, I ran Nearest once, Random on seeds 100--227 and MCTS on seeds 100--107. All four patrols used the same policy within a game. The two layouts used matching seeds, giving $2\times2\times(1+128+8)=548$ games. Each MCTS search restarts its random generator with the game seed. Patrols share queues, so I paired whole games by seed and counted how many more or fewer patrols finished after the move.
+For the I Passi experiment I chose 55 minutes as the time allowance and counted how many of the four patrols completed F. To measure how long the whole group took, I ran a second set of games with a generous 100-minute deadline and recorded the last finish in each game. The two deadlines require separate runs because MCTS uses the available time when choosing its next station. For each layout and deadline, I ran the deterministic Nearest policy once. For the other policies I varied the random seed, which fixes the sequence of random draws, using seeds 100--227 for Random and 100--107 for MCTS. All four patrols used the same policy within a game. The two layouts used matching seeds, giving $2\times2\times(1+128+8)=548$ games. Each MCTS search restarts its random generator with the game seed. Patrols share queues, so I paired whole games by seed and counted how many more or fewer patrols finished after the move.
 
+\clearpage
 \section{Results}
 \paragraph{How do patrols spend their time?}
-Every patrol finished with the longer deadline. In the initial layout, Random produced four different orders in every one of its 128 games. It saved 3.06 minutes of queueing per patrol against Nearest but added 17.88 minutes of walking. MCTS brought the last patrol home four minutes earlier on average than Nearest. Table~\ref{tab:time} gives both layouts. After the move, Nearest reached the shortest walk available and the last patrol arrived at minute 53, against 54 on average with MCTS.
+Every patrol finished in the 100-minute games, so each game yielded a completion time for the whole group. In the initial layout, Random produced four different orders in every one of its 128 games. It saved 3.06 minutes of queueing per patrol against Nearest but added 17.88 minutes of walking. With F at C7, the whole group finished in 55 minutes on average with MCTS, 59 with Nearest and 75.69 with Random. Table~\ref{tab:time} gives both layouts. After the move, Nearest reached the shortest walk available and the last patrol completed F at minute 53, against 54 on average with MCTS.
 
 \begin{table}[ht]
 \centering
@@ -66,8 +74,7 @@ MCTS & 31.69 & 30.41 & 2.91 & 2.50 & 55.00 & 54.00\\
 \paragraph{Which station should the leader move?}
 The initial minimum and median walks were 30 and 51 minutes. Moving D or F brought the minimum down to 27. The medians were 52 for D and 47 for F, selecting F. Moving the finish changes just the last leg of a fixed order. From six possible final stamp stations C8 is closer than C7. From the seventh (at C5) they are equally far away. Each stamp station ends $6!=720$ orders. Consequently \textbf{4,320 of 5,040 orders become shorter} and the remaining 720 have identical cost. The mean saving for a uniformly weighted order is exactly $25/7$ minutes. This calculation applies even to orders never observed in a simulated game.
 
-\clearpage
-\begin{table}[h]
+\begin{table}[ht]
 \centering
 \caption{Primary outcome at the 55-minute deadline. The counts at right compare games with the same seed before and after the move. Nearest is deterministic.}
 \label{tab:arrivals}
@@ -89,8 +96,9 @@ With Nearest all four patrols chose the same sequence in both layouts: C, D, B, 
 
 Across the eight matched MCTS games, six improved after the move, one tied and one worsened. The mean gain was 1.25 finishers per game. In seed 102, however, three patrols finished before the move and only two afterwards. Replanning can change visiting orders as well as the queues that patrols create for one another. Random gained 0.125 finishers on average, with zero finishers in 105 of 128 games even after relocation.
 
+\clearpage
 \section{Conclusion}
-For this game I would put F at C8. The move saves walking time for six of the seven possible last stamp stations and leaves the seventh unchanged. With Nearest, it gets the fourth patrol through F two minutes before the deadline. Random gives the shortest queues in both layouts, but even with F at C8 it rarely gets a patrol through the finish by minute 55.
+For this game I would put F at C8. The move saves walking time for six of the seven possible last stamp stations and leaves the seventh unchanged. With Nearest, moving F cuts the time the whole group needs from 59 to 53 minutes. With 55 minutes available, that same change takes the number of finishers from two to four. Random gives the shortest queues in both layouts, but even with F at C8 it rarely gets a patrol through the finish by minute 55.
 
 For a separate three-station game I could check the search methods against all 504 placements. With a budget of 19 distinct layouts, annealing found an optimum in 12 of 48 searches and random sampling in four. At a ceiling of 50 the counts were 18 and 20 (Appendix A). The evaluation budget matters when choosing a layout search.
 
@@ -152,5 +160,5 @@ For every finishing patrol, service records were checked for seven distinct stam
 In a separate single-patrol corridor, the start is one minute from A and four from B, A and B are five minutes apart, and services take seven minutes in total. With the finish next to A, visiting A first would take $1+5+6+7=19$ minutes. Visiting B first takes $4+5+1+7=17$, exactly the deadline. Nearest timed out, whereas MCTS finished at 17 in all 48 seeds. Moving the finish next to B made the nearest-first order optimal at 14 minutes. This small control illustrates how the last leg can change the best first decision.
 
 \paragraph{Budgeted searches for station locations.}
-An earlier, separate three-station experiment benchmarked search methods against all $9\times8\times7=504$ assignments on the same road graph. A greedy patrol policy chose by travel plus service duration. Layouts were ranked by completions, then capped finish-time sum and total queueing. I compared hill climbing and random search \citep{luke} with simulated annealing \citep{kirkpatrick}. At the 20-minute deadline and a matched budget of 19 distinct layouts, hill climbing found a global optimum from one of four starts. Random sampling found one in 4 of 48 searches and simulated annealing in 12 of 48. With a ceiling of 50 evaluations, the latter two counts became 20 and 18. The four starts shared twelve seeds, and the methods could stop at different costs under the ceiling. These are descriptive success counts. The selected eight-station relocation in the main study was evaluated exhaustively.
+An earlier, separate three-station experiment benchmarked search methods against all $9\times8\times7=504$ assignments on the same road graph. A greedy patrol policy chose by travel plus service duration. I ranked layouts first by the number of finishers, then by the sum of finish times (counting a timeout as one minute past the deadline), then by total time in queues. I compared hill climbing and random search \citep{luke} with simulated annealing \citep{kirkpatrick}. At the 20-minute deadline and a matched budget of 19 distinct layouts, hill climbing found a global optimum from one of four starts. Random sampling found one in 4 of 48 searches and simulated annealing in 12 of 48. With a ceiling of 50 evaluations, the latter two counts became 20 and 18. The four starts shared twelve seeds, and the methods could stop at different costs under the ceiling. These are descriptive success counts. The selected eight-station relocation in the main study was evaluated exhaustively.
 \end{document}

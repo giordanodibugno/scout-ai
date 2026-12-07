@@ -2394,3 +2394,23 @@ La tabella degli arrivi, le conclusioni e il confronto tra budget di ricerca
 sono nel corpo principale. Prima di usare i minuti simulati per fissare un
 orario reale, la verifica sul campo più informativa sarebbe cronometrare i
 due percorsi alternativi da G alla finale e la prova B.
+
+## 69. Le due domande del capo prima del gioco
+
+Chi prepara un gioco può avere già un orario di chiusura e voler sapere
+quante pattuglie finiranno in tempo. Può anche avere un pomeriggio da
+programmare e voler stimare quanto durerà il gioco per il gruppo intero.
+Quest'ultima misura va dalla partenza al completamento della prova finale
+da parte dell'ultima pattuglia. Se il gioco scade prima, quella partita dà
+il numero di pattuglie arrivate e lascia aperta la domanda sulla durata.
+
+Il report ora introduce pattuglie, prove, inventario e code prima
+dell'istanza dei sette timbri. Ai Passi, con la base più vicina e F in C7,
+due pattuglie finiscono entro i 55 minuti scelti per il test. Nella partita
+con 100 minuti a disposizione l'ultima finisce al minuto 59. Con F in C8 i
+due risultati sono quattro pattuglie e 53 minuti. La partita lunga è
+necessaria anche perché MCTS sceglie tenendo conto della scadenza.
+
+Abbiamo confrontato le definizioni con le regole del simulatore e verificato
+il PDF ricompilato: quattro pagine di testo e bibliografia più una di
+appendice. Le due tabelle dei risultati si leggono insieme a pagina 3.
