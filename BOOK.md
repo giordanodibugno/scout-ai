@@ -2427,3 +2427,22 @@ mostra perché conta anche la mediana: D e F danno entrambe un minimo di
 27 minuti di cammino, ma sull'insieme degli ordini la mediana è 52 spostando
 D e 47 spostando F. Solo dopo questa scelta si simulano le code e si
 confrontano le strategie delle pattuglie.
+
+## 70. Che cosa conclude il progetto
+
+Prima di organizzare un gioco, il capo può provare più disposizioni con le
+stesse regole e seguire nel replay la pattuglia che finisce per ultima.
+Il corridoio mostra quando conviene anticipare l'ultima tappa scegliendo
+per prima una base più lontana. Ai Passi una diversa posizione della
+finale rende invece sufficiente seguire la base più vicina per ottenere
+il cammino minimo. Anche per la ricerca delle posizioni conta il contesto:
+sulle 504 disposizioni dello studio a tre basi conosciamo l'ottimo e
+possiamo misurare quanto spesso ogni metodo lo raggiunge a budget diversi.
+
+La conclusione del report riunisce questi risultati e identifica la verifica
+che manca. Una partita reale permetterebbe di confrontare percorsi scelti,
+code e tempi finali con quelli simulati. La partenza comune nello studio
+principale lascia aperta anche la questione dell'equità fra partenze diverse.
+Il valore educativo del gioco richiede il riscontro dei ragazzi e dei capi.
+Abbiamo ricontrollato gli esempi nei registri e la conclusione a pagina 4
+del PDF ricompilato.
