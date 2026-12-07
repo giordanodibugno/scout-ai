@@ -72,7 +72,14 @@ MCTS & 31.69 & 30.41 & 2.91 & 2.50 & 55.00 & 54.00\\
 \end{table}
 
 \paragraph{Which station should the leader move?}
-Across the 5,040 visiting orders, the shortest walk in the initial layout took 30 minutes and the median walk took 51. Moving D or F brought the minimum down to 27. The medians were 52 for D and 47 for F, selecting F. Moving the finish changes just the last leg of a fixed order. From six possible final stamp stations C8 is closer than C7. From the seventh (at C5) they are equally far away. Each stamp station ends $6!=720$ orders. Consequently \textbf{4,320 of 5,040 orders become shorter} and the remaining 720 have identical cost. The mean saving for a uniformly weighted order is exactly $25/7$ minutes. This calculation applies even to orders never observed in a simulated game.
+Figure~\ref{fig:relocation} compares all eight moves with walking times calculated before simulating queues. In the initial layout, the minimum was 30 minutes and the median was 51. Moving the finish changes just the last leg of a fixed order. From six possible final stamp stations C8 is closer than C7. From the seventh (at C5) they are equally far away. Each stamp station ends $6!=720$ orders. Consequently \textbf{4,320 of 5,040 orders become shorter} and the remaining 720 have identical cost. The mean saving for a uniformly weighted order is exactly $25/7$ minutes. This calculation applies even to orders never observed in a simulated game.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{relocation-choice.pdf}
+\caption{Each letter names the station moved to C8. Across all 5,040 orders, moving D or F gives the shortest possible walk (27 minutes). F wins the tie with a median of 47 minutes against 52 for D.}
+\label{fig:relocation}
+\end{figure}
 
 \begin{table}[ht]
 \centering
@@ -96,7 +103,6 @@ With Nearest all four patrols chose the same sequence in both layouts: C, D, B, 
 
 For MCTS, the 75\% in the Better column means that moving F allowed at least one more patrol to finish in six of the eight pairs. The mean gain was 1.25 finishers per game. In seed 102, however, three patrols finished before the move and only two afterwards. Replanning can change visiting orders as well as the queues that patrols create for one another. Random gained 0.125 finishers on average, with zero finishers in 105 of 128 games even after relocation.
 
-\clearpage
 \section{Conclusion}
 
 Before setting up a Scout game, I can now test a proposed layout, its entry rules and its deadline together. For a fixed time allowance, Scout AI counts how many patrols complete the mission. When every patrol finishes, it also measures how long the whole group needs. The replay makes those figures useful for planning: I can follow the last team and see which walk or queue held it up. In I Passi I could account for two additional finishers by tracing a six-minute saving on the final leg.

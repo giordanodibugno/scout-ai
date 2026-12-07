@@ -2463,6 +2463,14 @@ e un peggioramento, ciascuno pari al 12,5%. Abbiamo ricalcolato le quote
 dai registri a 55 minuti: per Casuale migliorano 15 coppie su 128 (11,7%),
 mentre per Base più vicina il 100% si riferisce all'unica coppia deterministica.
 
+La figura 2 a pagina 3 spiega perché fra gli otto spostamenti in C8
+abbiamo scelto F. Nel pannello di sinistra ogni lettera è la base spostata.
+I minimi di cammino raggruppano D e F a 27 minuti, A a 28, B ed E a 29,
+G a 30, C e H a 31. Nel pannello di destra restano le due alternative a
+pari merito. Sui 5.040 ordini la mediana è 47 minuti spostando F e 52
+spostando D. I due pannelli provengono dal registro delle disposizioni.
+La tabella 2 misura poi l'effetto in partita, includendo le code.
+
 Abbiamo reso esplicite queste convenzioni alla prima lettura e introdotto
 il confronto a tre basi prima di citarne i risultati nella conclusione.
 Il PDF ricompilato ha quattro pagine principali e una di appendice. Nel
